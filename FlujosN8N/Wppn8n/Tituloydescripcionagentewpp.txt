@@ -1,0 +1,4 @@
+Titulo:
+Agente Conversacional Omnicanal para WhatsApp con Base de Conocimientos Avanzada
+Descripción:
+Ecosistema automatizado en n8n diseñado para implementar canales de atención al cliente hiperpersonalizados y autónomos mediante Inteligencia Artificial. El sistema integra dos componentes fundamentales: por un lado, un flujo de extracción y curaduría de datos, que mapea sitios web, filtra archivos multimedia y automatiza el scraping estructurado para construir una "enciclopedia" o base de conocimientos empresarial libre de errores; por el otro, un motor conversacional, el cual actúa como un Agente de WhatsApp que se dispara ante mensajes entrantes, gestionando de forma inteligente la memoria de la conversación y herramientas avanzadas de razonamiento (pensar). Una infraestructura escalable ideal para resolver consultas complejas en tiempo real, garantizando respuestas precisas alineadas con la información oficial de la compañía.

@@ -1,0 +1,4 @@
+Titulo:
+Generador Automatizado de imagenes y videos de productos para eCommerce con IA
+Descripción:
+Ecosistema de automatización avanzada en n8n diseñado para transformar la carga de productos en un proceso de creación multimedia automatizado a gran escala. A partir de un simple formulario, el flujo realiza web scraping de la página del producto para extraer sus datos e imágenes base, procesándolos mediante Inteligencia Artificial generativa. El sistema opera en tres niveles paralelos: genera lienzos de diseño optimizados, itera de forma inteligente para crear múltiples variaciones de imágenes comerciales del producto y produce contenido en video de manera autónoma, almacenando todos los activos finales listos para canales de venta. Una solución clave para reducir drásticamente el time-to-market y escalar la producción de contenido visual en catálogos digitales.

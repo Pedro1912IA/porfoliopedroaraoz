@@ -1,0 +1,2449 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PEDRO ARAOZ - The Digital Architect | Applied AI &amp; Automation</title>
+<meta content="Portfolio of PEDRO ARAOZ - The Digital Architect. Specialized in Applied AI and automations." name="description"/>
+<meta content="AI, Artificial Intelligence, Digital Architect, Neural Networks, Pedro Araoz, Automations, Workflows" name="keywords"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700;900&amp;family=Inter:wght@300;400;700&amp;family=Space+Grotesk:wght@400;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-surface": "#2f3131",
+                        "tertiary-fixed-dim": "#3d484f",
+                        "on-tertiary": "#d8e4ed",
+                        "primary": "#000000",
+                        "primary-fixed-dim": "#474747",
+                        "on-error-container": "#410002",
+                        "surface-container-high": "#e8e8e8",
+                        "on-secondary-fixed": "#121d23",
+                        "on-secondary-fixed-variant": "#323d44",
+                        "background": "#ffffff",
+                        "on-tertiary-fixed": "#ffffff",
+                        "error": "#ba1a1a",
+                        "on-surface": "#1a1c1c",
+                        "primary-container": "#3b3b3b",
+                        "on-tertiary-container": "#ffffff",
+                        "surface-bright": "#ffffff",
+                        "surface-variant": "#eaf6ff",
+                        "on-tertiary-fixed-variant": "#d8e4ed",
+                        "surface-container": "#eeeeee",
+                        "on-primary-container": "#ffffff",
+                        "tertiary": "#323d44",
+                        "secondary-container": "#eaf6ff",
+                        "outline-variant": "#c6c6c6",
+                        "on-primary": "#e2e2e2",
+                        "secondary-fixed": "#bcc8d1",
+                        "outline": "#777777",
+                        "secondary-fixed-dim": "#a1adb5",
+                        "surface-container-low": "#f9f9f9",
+                        "on-secondary-container": "#121d23",
+                        "primary-fixed": "#5e5e5e",
+                        "tertiary-fixed": "#546067",
+                        "on-surface-variant": "#474747",
+                        "inverse-on-surface": "#f0f1f1",
+                        "secondary": "#546067",
+                        "on-background": "#000000",
+                        "surface-container-highest": "#e2e2e2",
+                        "error-container": "#ffdad6",
+                        "on-primary-fixed-variant": "#e2e2e2",
+                        "on-secondary": "#ffffff",
+                        "surface": "#ffffff",
+                        "tertiary-container": "#6a767e",
+                        "on-error": "#ffffff",
+                        "on-primary-fixed": "#ffffff",
+                        "inverse-primary": "#c6c6c6",
+                        "surface-tint": "#5e5e5e",
+                        "surface-dim": "#dadada"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0px",
+                        "lg": "0px",
+                        "xl": "0px",
+                        "full": "0px"
+                    },
+                    "spacing": {},
+                    "fontFamily": {
+                        "headline": ["Space Grotesk", "Roboto", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                        "label": ["Inter", "sans-serif"]
+                    },
+                    "animation": {
+                        "marquee": "marquee 25s linear infinite",
+                    },
+                    "keyframes": {
+                        "marquee": {
+                            "0%": { transform: "translateX(0%)" },
+                            "100%": { transform: "translateX(-50%)" },
+                        }
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #ffffff;
+            color: #000000;
+        }
+
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .ethereal-glass {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+
+        .neural-line {
+            width: 1px;
+            background: #a1adb5;
+            opacity: 0.3;
+        }
+
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        .aspect-video-tall {
+            aspect-ratio: 9 / 16;
+        }
+
+        .form-input-minimal {
+            background: transparent;
+            border: none;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+            padding: 1.5rem 0.5rem;
+            transition: all 0.3s ease;
+        }
+
+        .form-input-minimal:focus {
+            outline: none;
+            border-bottom-color: #000;
+            box-shadow: none;
+        }
+
+        .form-label-minimal {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.65rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            color: rgba(0, 0, 0, 0.4);
+            transition: all 0.3s ease;
+        }
+
+        .form-group:focus-within .form-label-minimal {
+            color: #000;
+        }
+
+        /* n8n Interactive SVG Styles */
+        .n8n-canvas {
+            background-color: #f7f7fa;
+            background-image: radial-gradient(rgba(0, 0, 0, 0.04) 1.5px, transparent 1.5px);
+            background-size: 16px 16px;
+            border-radius: 0px;
+            border: 1px solid rgba(0, 0, 0, 0.05);
+            overflow: visible;
+        }
+        .nodo-n8n {
+            cursor: pointer;
+            transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+            transform-box: fill-box;
+            transform-origin: center;
+        }
+        .nodo-n8n rect.node-rect {
+            transition: stroke 0.2s ease, fill 0.2s ease, filter 0.2s ease;
+        }
+        .nodo-n8n circle.node-circle {
+            transition: stroke 0.2s ease, fill 0.2s ease, filter 0.2s ease;
+        }
+        .nodo-n8n:hover {
+            transform: scale(1.06);
+        }
+        .nodo-n8n:hover rect.node-rect {
+            stroke: #ff6b4a !important;
+            stroke-width: 2px !important;
+            filter: drop-shadow(0 2px 6px rgba(255, 107, 74, 0.25));
+        }
+        .nodo-n8n:hover circle.node-circle {
+            stroke: #ff6b4a !important;
+            stroke-width: 2px !important;
+            filter: drop-shadow(0 2px 6px rgba(255, 107, 74, 0.25));
+        }
+        
+        /* Cable and flow connection hover system */
+        .cable-n8n {
+            stroke: #94a3b8;
+            stroke-width: 2px;
+            fill: none;
+            stroke-linecap: round;
+            transition: stroke 0.25s ease, stroke-width 0.25s ease, filter 0.25s ease;
+        }
+        .cable-n8n-dashed {
+            stroke: #94a3b8;
+            stroke-width: 1.5px;
+            fill: none;
+            stroke-dasharray: 4 4;
+            stroke-linecap: round;
+            transition: stroke 0.25s ease, stroke-width 0.25s ease, filter 0.25s ease;
+        }
+        .connection-group {
+            cursor: pointer;
+        }
+        .connection-group:hover .cable-n8n {
+            stroke: #ff6b4a;
+            stroke-width: 3.5px;
+            filter: drop-shadow(0 0 5px rgba(255, 107, 74, 0.7));
+            stroke-dasharray: 8 4;
+            animation: dataFlowActive 0.8s linear infinite;
+        }
+        .connection-group:hover .cable-n8n-dashed {
+            stroke: #ff6b4a;
+            stroke-width: 2.5px;
+            filter: drop-shadow(0 0 5px rgba(255, 107, 74, 0.7));
+            stroke-dasharray: 6 3;
+            animation: dataFlowActive 0.8s linear infinite;
+        }
+        @keyframes dataFlowActive {
+            to {
+                stroke-dashoffset: -20;
+            }
+        }
+
+        /* Custom Tooltip */
+        #n8n-tooltip {
+            pointer-events: none;
+            opacity: 0;
+            position: fixed;
+            z-index: 500;
+            background: rgba(0, 0, 0, 0.95);
+            border: 1px solid rgba(255, 107, 74, 0.4);
+            border-radius: 0px;
+            padding: 8px 12px;
+            color: #ffffff;
+            font-size: 0.75rem;
+            max-width: 280px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+            transition: opacity 0.25s ease;
+            backdrop-filter: blur(8px);
+        }
+        #n8n-tooltip strong {
+            color: #ff6b4a;
+            font-family: 'Space Grotesk', sans-serif;
+            display: block;
+            margin-bottom: 2px;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        /* Slider styling */
+        .slider-container {
+            position: relative;
+            width: 100%;
+        }
+        .slider-track {
+            display: flex;
+            transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            width: 400%; /* 4 slides */
+        }
+        .slider-slide {
+            width: 25%; /* each is 1/4 of track */
+            flex-shrink: 0;
+            padding: 0 0.5rem;
+        }
+        .n8n-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            transition: all 0.3s ease;
+        }
+
+        /* n8n Overlay Hover Layers */
+        .nodo-n8n-overlay {
+            position: absolute;
+            cursor: pointer;
+            border: 2px solid transparent;
+            border-radius: 12px;
+            transition: border-color 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+            z-index: 30;
+        }
+        .nodo-n8n-overlay:hover {
+            border-color: #ffffff !important;
+            box-shadow: 0 0 15px rgba(255, 107, 74, 0.6) !important;
+            background-color: rgba(255, 107, 74, 0.04) !important;
+        }
+        .nodo-n8n-overlay-circle {
+            border-radius: 50% !important;
+        }
+
+        /* Art Gallery Grid & Card Styles */
+        .art-gallery-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 4rem;
+        }
+        @media (min-width: 768px) {
+            .art-gallery-grid {
+                grid-template-columns: repeat(2, 1fr);
+                column-gap: 3rem;
+                row-gap: 5rem;
+            }
+        }
+        @media (min-width: 1024px) {
+            .art-gallery-grid {
+                grid-template-columns: repeat(4, 1fr);
+                column-gap: 2rem;
+                row-gap: 4rem;
+            }
+        }
+        
+        .art-gallery-card {
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            background: transparent;
+            transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .art-gallery-card:hover {
+            transform: translateY(-6px);
+        }
+        
+        .art-gallery-media {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            overflow: hidden;
+            background-color: #0c0c0e;
+            transition: box-shadow 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+            border: 1px solid rgba(0, 0, 0, 0.04);
+        }
+        .art-gallery-card:hover .art-gallery-media {
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.08);
+        }
+        
+        .art-gallery-media img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: 10;
+            opacity: 1;
+            transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .art-gallery-card:hover .art-gallery-media img {
+            opacity: 0;
+            transform: scale(1.03);
+        }
+        
+        .art-gallery-media video {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: 5;
+            opacity: 0;
+            transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .art-gallery-card:hover .art-gallery-media video {
+            opacity: 1;
+        }
+        
+        .project-details-panel {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.6s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.4s ease;
+            opacity: 0;
+        }
+        .project-details-panel.is-expanded {
+            max-height: 800px;
+            opacity: 1;
+        }
+        
+        .project-expand-btn span.material-symbols-outlined {
+            transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .project-expand-btn.is-active span.material-symbols-outlined {
+            transform: rotate(180deg);
+        }
+    </style>
+</head>
+<body class="font-body antialiased relative selection:bg-primary selection:text-on-primary">
+<!-- Fluid Progress / Neural Line -->
+<div class="fixed left-8 top-0 bottom-0 z-0 neural-line hidden md:block">
+<div class="w-full bg-[#546067] absolute top-0 transition-all duration-300 shadow-[0_0_15px_rgba(84,96,103,0.5)]" id="neural-pulse" style="height: 0%"></div>
+</div>
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-[100] ethereal-glass transition-colors duration-500 border-b border-black/5">
+<div class="flex justify-between items-center w-full px-8 py-5 max-w-full">
+<a href="#inicio" class="text-xl font-black tracking-tighter text-black font-headline uppercase hover:opacity-80 transition-opacity">
+                PEDRO ARAOZ
+            </a>
+<div class="hidden lg:flex gap-8 items-center">
+<a class="font-headline font-bold tracking-tighter uppercase text-black/40 hover:text-black transition-all text-xs" href="#proyectos-destacados">
+<span class="lang-es">Proyectos</span>
+<span class="lang-en hidden">Projects</span>
+</a>
+<a class="font-headline font-bold tracking-tighter uppercase text-black/40 hover:text-black transition-all text-xs" href="#avatares">
+<span class="lang-es">Avatares</span>
+<span class="lang-en hidden">Avatars</span>
+</a>
+<a class="font-headline font-bold tracking-tighter uppercase text-black/40 hover:text-black transition-all text-xs" href="#experiencias">
+<span class="lang-es">Experiencia</span>
+<span class="lang-en hidden">Experience</span>
+</a>
+<a class="font-headline font-bold tracking-tighter uppercase text-black/40 hover:text-black transition-all text-xs" href="#sobre-mi">
+<span class="lang-es">Sobre mí</span>
+<span class="lang-en hidden">About Me</span>
+</a>
+<a class="font-headline font-bold tracking-tighter uppercase text-black/40 hover:text-black transition-all text-xs" href="#contacto">
+<span class="lang-es">Contacto</span>
+<span class="lang-en hidden">Contact</span>
+</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="font-headline font-bold tracking-tighter uppercase text-black text-xs">
+                    EN/ES
+                </button>
+<button class="lg:hidden text-primary">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Hero Section (Inicio) -->
+<section class="relative h-screen w-full flex items-center justify-center bg-white overflow-hidden" id="inicio">
+<div class="absolute inset-0 bg-gradient-to-br from-white via-[#eaf6ff] to-white opacity-40 z-0"></div>
+<div class="relative z-10 text-center px-8 flex flex-col items-center">
+<div class="font-label text-xs md:text-sm tracking-[0.4em] text-black/40 uppercase font-bold mb-6">
+    AI Automation Specialist
+</div>
+<h1 class="font-headline text-[8vw] md:text-[6.5vw] font-black text-black leading-none tracking-tighter uppercase">
+<span class="lang-es">Arquitecto de<br/>Realidades Digitales</span>
+<span class="lang-en hidden">Architect of<br/>Digital Realities</span>
+</h1>
+<p class="font-body font-light text-black/60 text-base md:text-lg mt-8 max-w-2xl mx-auto uppercase tracking-widest leading-relaxed">
+<span class="lang-es">Traduciendo necesidades complejas en agentes inteligentes y sistemas de automatización de alto impacto.</span>
+<span class="lang-en hidden">Translating complex needs into intelligent agents and high-impact automation systems.</span>
+</p>
+<a class="mt-20 group flex flex-col items-center gap-4 text-black hover:opacity-80 transition-opacity" href="#avatares">
+<span class="font-label text-xs tracking-[0.2em] uppercase font-bold">
+<span class="lang-es">Desliza para descubrir ↓</span>
+<span class="lang-en hidden">Scroll to discover ↓</span>
+</span>
+<span class="material-symbols-outlined text-2xl animate-bounce mt-2">arrow_downward</span>
+</a>
+</div>
+</section>
+<!-- Partners / Compañías Section -->
+<section class="py-16 bg-white border-b border-black/5 overflow-hidden">
+<div class="container mx-auto px-8 mb-8 md:pl-24">
+<div class="font-label text-xs tracking-[0.3em] text-black/40 uppercase font-bold">
+<span class="lang-es">Compañías / Partners</span>
+<span class="lang-en hidden">Companies / Partners</span>
+</div>
+</div>
+<div class="relative flex overflow-hidden group">
+<!-- Left and Right Gradient Overlays for Seamless Fade Edge Effect -->
+<div class="absolute left-0 top-0 bottom-0 w-16 md:w-32 bg-gradient-to-r from-white via-white/80 to-transparent z-10 pointer-events-none"></div>
+<div class="absolute right-0 top-0 bottom-0 w-16 md:w-32 bg-gradient-to-l from-white via-white/80 to-transparent z-10 pointer-events-none"></div>
+<div class="flex py-4 animate-marquee whitespace-nowrap min-w-full">
+<!-- Logo Set 1 -->
+<div class="flex items-center justify-around gap-12 md:gap-24 px-12 min-w-full">
+<img loading="lazy" src="imagenesmarcas/ypflogo.png" alt="YPF" class="h-10 md:h-14 w-auto object-contain grayscale opacity-50 hover:opacity-100 hover:grayscale-0 transition-all duration-300 select-none"/>
+<img loading="lazy" src="imagenesmarcas/Grupo-Bacar-Horizontal-01.png" alt="Bacar" class="h-10 md:h-14 w-auto object-contain grayscale opacity-50 hover:opacity-100 hover:grayscale-0 transition-all duration-300 select-none"/>
+<img loading="lazy" src="imagenesmarcas/Medtronic-Logo.png" alt="Medtronic" class="h-10 md:h-14 w-auto object-contain grayscale opacity-50 hover:opacity-100 hover:grayscale-0 transition-all duration-300 select-none"/>
+<img loading="lazy" src="imagenesmarcas/sm_1639410879-logo-permaquim (3).jpg" alt="Permaquim" class="h-10 md:h-14 w-auto object-contain grayscale opacity-50 hover:opacity-100 hover:grayscale-0 transition-all duration-300 select-none"/>
+<img loading="lazy" src="imagenesmarcas/fundacionrealmedrid.png" alt="Fundación Real Madrid" class="h-10 md:h-14 w-auto object-contain grayscale opacity-50 hover:opacity-100 hover:grayscale-0 transition-all duration-300 select-none"/>
+<img loading="lazy" src="imagenesmarcas/ombu.jfif" alt="Ombú" class="h-10 md:h-14 w-auto object-contain grayscale opacity-50 hover:opacity-100 hover:grayscale-0 transition-all duration-300 select-none"/>
+<img loading="lazy" src="imagenesmarcas/full.png" alt="Full" class="h-10 md:h-14 w-auto object-contain grayscale opacity-50 hover:opacity-100 hover:grayscale-0 transition-all duration-300 select-none"/>
+<img loading="lazy" src="imagenesmarcas/estanciamayor.png" alt="Estancia Mayor" class="h-10 md:h-14 w-auto object-contain grayscale opacity-50 hover:opacity-100 hover:grayscale-0 transition-all duration-300 select-none"/>
+<img loading="lazy" src="imagenesmarcas/images.jfif" alt="Brand Logo 1" class="h-10 md:h-14 w-auto object-contain grayscale opacity-50 hover:opacity-100 hover:grayscale-0 transition-all duration-300 select-none"/>
+<img loading="lazy" src="imagenesmarcas/images (1).jfif" alt="Brand Logo 2" class="h-10 md:h-14 w-auto object-contain grayscale opacity-50 hover:opacity-100 hover:grayscale-0 transition-all duration-300 select-none"/>
+</div>
+<!-- Duplicate Set for Seamless Loop -->
+<div class="flex items-center justify-around gap-12 md:gap-24 px-12 min-w-full">
+<img loading="lazy" src="imagenesmarcas/ypflogo.png" alt="YPF" class="h-10 md:h-14 w-auto object-contain grayscale opacity-50 hover:opacity-100 hover:grayscale-0 transition-all duration-300 select-none"/>
+<img loading="lazy" src="imagenesmarcas/Grupo-Bacar-Horizontal-01.png" alt="Bacar" class="h-10 md:h-14 w-auto object-contain grayscale opacity-50 hover:opacity-100 hover:grayscale-0 transition-all duration-300 select-none"/>
+<img loading="lazy" src="imagenesmarcas/Medtronic-Logo.png" alt="Medtronic" class="h-10 md:h-14 w-auto object-contain grayscale opacity-50 hover:opacity-100 hover:grayscale-0 transition-all duration-300 select-none"/>
+<img loading="lazy" src="imagenesmarcas/sm_1639410879-logo-permaquim (3).jpg" alt="Permaquim" class="h-10 md:h-14 w-auto object-contain grayscale opacity-50 hover:opacity-100 hover:grayscale-0 transition-all duration-300 select-none"/>
+<img loading="lazy" src="imagenesmarcas/fundacionrealmedrid.png" alt="Fundación Real Madrid" class="h-10 md:h-14 w-auto object-contain grayscale opacity-50 hover:opacity-100 hover:grayscale-0 transition-all duration-300 select-none"/>
+<img loading="lazy" src="imagenesmarcas/ombu.jfif" alt="Ombú" class="h-10 md:h-14 w-auto object-contain grayscale opacity-50 hover:opacity-100 hover:grayscale-0 transition-all duration-300 select-none"/>
+<img loading="lazy" src="imagenesmarcas/full.png" alt="Full" class="h-10 md:h-14 w-auto object-contain grayscale opacity-50 hover:opacity-100 hover:grayscale-0 transition-all duration-300 select-none"/>
+<img loading="lazy" src="imagenesmarcas/estanciamayor.png" alt="Estancia Mayor" class="h-10 md:h-14 w-auto object-contain grayscale opacity-50 hover:opacity-100 hover:grayscale-0 transition-all duration-300 select-none"/>
+<img loading="lazy" src="imagenesmarcas/images.jfif" alt="Brand Logo 1" class="h-10 md:h-14 w-auto object-contain grayscale opacity-50 hover:opacity-100 hover:grayscale-0 transition-all duration-300 select-none"/>
+<img loading="lazy" src="imagenesmarcas/images (1).jfif" alt="Brand Logo 2" class="h-10 md:h-14 w-auto object-contain grayscale opacity-50 hover:opacity-100 hover:grayscale-0 transition-all duration-300 select-none"/>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Proyectos Destacados Section -->
+<section id="proyectos-destacados" class="py-32 bg-white border-b border-black/5 font-body">
+    <div class="container mx-auto px-8 md:pl-24">
+        <!-- Section Header -->
+        <div class="mb-20">
+            <h2 class="font-headline text-5xl md:text-7xl font-black text-black tracking-tighter uppercase mb-2">
+                <span class="lang-es">Casos de Estudio</span>
+                <span class="lang-en hidden">Case Studies</span>
+            </h2>
+            <div class="font-label text-xs tracking-[0.3em] text-black/40 uppercase font-bold">
+                <span class="lang-es">00 / Portafolio Principal</span>
+                <span class="lang-en hidden">00 / Core Portfolio</span>
+            </div>
+        </div>
+
+        <!-- Grid -->
+        <div class="art-gallery-grid" id="proyectos-destacados-grid">
+            <!-- Proyecto 1 -->
+            <div class="art-gallery-card" data-project-path="VideoProyecto/proyecto_1_avatar" data-project-num="01">
+                <div class="art-gallery-media">
+                    <video loop muted playsinline preload="metadata">
+                        <source src="VideoProyecto/proyecto_1_avatar/video.mp4" type="video/mp4">
+                    </video>
+                    <img loading="lazy" src="VideoProyecto/proyecto_1_avatar/portada.jpeg" alt="YPF Avatar Interactivo Cover">
+                </div>
+                <div class="mt-8 flex flex-col">
+                    <div class="flex justify-between items-baseline mb-3">
+                        <span class="project-client font-label text-[10px] font-bold text-black/40 uppercase tracking-[0.2em]">
+                            <span class="lang-es">Cargando Cliente...</span>
+                            <span class="lang-en hidden">Loading Client...</span>
+                        </span>
+                        <span class="project-tag font-label text-[9px] text-black/30 tracking-widest uppercase">01 / AVATAR IA</span>
+                    </div>
+                    <h3 class="project-title font-headline text-2xl lg:text-lg xl:text-xl font-black text-black uppercase tracking-tight mb-4">
+                        <span class="lang-es">Cargando Proyecto...</span>
+                        <span class="lang-en hidden">Loading Project...</span>
+                    </h3>
+                    <p class="project-desc font-body text-black/60 text-sm leading-relaxed tracking-wide">
+                        <span class="lang-es">Cargando descripción...</span>
+                        <span class="lang-en hidden">Loading description...</span>
+                    </p>
+                    
+                    <!-- Collapsible Details Panel -->
+                    <div class="project-details-panel">
+                        <div class="pt-8 pb-4 space-y-6 border-t border-black/5 mt-6">
+                            <div>
+                                <h4 class="font-label text-[10px] font-bold uppercase tracking-[0.2em] text-black mb-3">
+                                    <span class="lang-es">Capacidades Clave</span>
+                                    <span class="lang-en hidden">Key Capabilities</span>
+                                </h4>
+                                <ul class="project-capabilities list-none text-xs text-black/50 space-y-2 leading-relaxed">
+                                    <!-- Filled by JS -->
+                                </ul>
+                            </div>
+                            <div class="project-adaptability-container">
+                                <h4 class="project-adaptability-title font-label text-[10px] font-bold uppercase tracking-[0.2em] text-black mb-3">
+                                    <!-- Filled by JS -->
+                                </h4>
+                                <p class="project-adaptability text-xs text-black/50 leading-relaxed">
+                                    <!-- Filled by JS -->
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button class="project-expand-btn self-start text-left font-label text-[10px] font-bold uppercase tracking-[0.2em] text-black/40 hover:text-black transition-all duration-300 flex items-center gap-1.5 mt-6">
+                        <span class="btn-text lang-es">Ver detalles</span>
+                        <span class="btn-text lang-en hidden">View details</span>
+                        <span class="material-symbols-outlined text-sm font-light">expand_more</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Proyecto 2 -->
+            <div class="art-gallery-card" data-project-path="VideoProyecto/proyecto_2_mail" data-project-num="02">
+                <div class="art-gallery-media">
+                    <video loop muted playsinline preload="metadata">
+                        <source src="VideoProyecto/proyecto_2_mail/videomailn8n.mp4" type="video/mp4">
+                    </video>
+                    <img loading="lazy" src="VideoProyecto/proyecto_2_mail/portada.jpeg" alt="Email IA Cover">
+                </div>
+                <div class="mt-8 flex flex-col">
+                    <div class="flex justify-between items-baseline mb-3">
+                        <span class="project-client font-label text-[10px] font-bold text-black/40 uppercase tracking-[0.2em]">
+                            <span class="lang-es">Cargando Cliente...</span>
+                            <span class="lang-en hidden">Loading Client...</span>
+                        </span>
+                        <span class="project-tag font-label text-[9px] text-black/30 tracking-widest uppercase">02 / AGENTE EMAIL</span>
+                    </div>
+                    <h3 class="project-title font-headline text-2xl lg:text-lg xl:text-xl font-black text-black uppercase tracking-tight mb-4">
+                        <span class="lang-es">Cargando Proyecto...</span>
+                        <span class="lang-en hidden">Loading Project...</span>
+                    </h3>
+                    <p class="project-desc font-body text-black/60 text-sm leading-relaxed tracking-wide">
+                        <span class="lang-es">Cargando descripción...</span>
+                        <span class="lang-en hidden">Loading description...</span>
+                    </p>
+                    
+                    <!-- Collapsible Details Panel -->
+                    <div class="project-details-panel">
+                        <div class="pt-8 pb-4 space-y-6 border-t border-black/5 mt-6">
+                            <div>
+                                <h4 class="font-label text-[10px] font-bold uppercase tracking-[0.2em] text-black mb-3">
+                                    <span class="lang-es">Capacidades Clave</span>
+                                    <span class="lang-en hidden">Key Capabilities</span>
+                                </h4>
+                                <ul class="project-capabilities list-none text-xs text-black/50 space-y-2 leading-relaxed">
+                                    <!-- Filled by JS -->
+                                </ul>
+                            </div>
+                            <div class="project-adaptability-container">
+                                <h4 class="project-adaptability-title font-label text-[10px] font-bold uppercase tracking-[0.2em] text-black mb-3">
+                                    <!-- Filled by JS -->
+                                </h4>
+                                <p class="project-adaptability text-xs text-black/50 leading-relaxed">
+                                    <!-- Filled by JS -->
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button class="project-expand-btn self-start text-left font-label text-[10px] font-bold uppercase tracking-[0.2em] text-black/40 hover:text-black transition-all duration-300 flex items-center gap-1.5 mt-6">
+                        <span class="btn-text lang-es">Ver detalles</span>
+                        <span class="btn-text lang-en hidden">View details</span>
+                        <span class="material-symbols-outlined text-sm font-light">expand_more</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Proyecto 3 -->
+            <div class="art-gallery-card" data-project-path="VideoProyecto/proyecto_3_ecommerce" data-project-num="03">
+                <div class="art-gallery-media">
+                    <video loop muted playsinline preload="metadata">
+                        <source src="VideoProyecto/proyecto_3_ecommerce/videoecommercen8n.mp4" type="video/mp4">
+                    </video>
+                    <img loading="lazy" src="VideoProyecto/proyecto_3_ecommerce/portada.jpeg" alt="Generacion Audiovisual E-commerce Cover">
+                </div>
+                <div class="mt-8 flex flex-col">
+                    <div class="flex justify-between items-baseline mb-3">
+                        <span class="project-client font-label text-[10px] font-bold text-black/40 uppercase tracking-[0.2em]">
+                            <span class="lang-es">Cargando Cliente...</span>
+                            <span class="lang-en hidden">Loading Client...</span>
+                        </span>
+                        <span class="project-tag font-label text-[9px] text-black/30 tracking-widest uppercase">03 / AUDIOVISUAL IA</span>
+                    </div>
+                    <h3 class="project-title font-headline text-2xl lg:text-lg xl:text-xl font-black text-black uppercase tracking-tight mb-4">
+                        <span class="lang-es">Cargando Proyecto...</span>
+                        <span class="lang-en hidden">Loading Project...</span>
+                    </h3>
+                    <p class="project-desc font-body text-black/60 text-sm leading-relaxed tracking-wide">
+                        <span class="lang-es">Cargando descripción...</span>
+                        <span class="lang-en hidden">Loading description...</span>
+                    </p>
+                    
+                    <!-- Collapsible Details Panel -->
+                    <div class="project-details-panel">
+                        <div class="pt-8 pb-4 space-y-6 border-t border-black/5 mt-6">
+                            <div>
+                                <h4 class="font-label text-[10px] font-bold uppercase tracking-[0.2em] text-black mb-3">
+                                    <span class="lang-es">Capacidades Clave</span>
+                                    <span class="lang-en hidden">Key Capabilities</span>
+                                </h4>
+                                <ul class="project-capabilities list-none text-xs text-black/50 space-y-2 leading-relaxed">
+                                    <!-- Filled by JS -->
+                                </ul>
+                            </div>
+                            <div class="project-adaptability-container">
+                                <h4 class="project-adaptability-title font-label text-[10px] font-bold uppercase tracking-[0.2em] text-black mb-3">
+                                    <!-- Filled by JS -->
+                                </h4>
+                                <p class="project-adaptability text-xs text-black/50 leading-relaxed">
+                                    <!-- Filled by JS -->
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button class="project-expand-btn self-start text-left font-label text-[10px] font-bold uppercase tracking-[0.2em] text-black/40 hover:text-black transition-all duration-300 flex items-center gap-1.5 mt-6">
+                        <span class="btn-text lang-es">Ver detalles</span>
+                        <span class="btn-text lang-en hidden">View details</span>
+                        <span class="material-symbols-outlined text-sm font-light">expand_more</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Proyecto 4 -->
+            <div class="art-gallery-card" data-project-path="VideoProyecto/proyecto_4_wpp" data-project-num="04">
+                <div class="art-gallery-media">
+                    <video loop muted playsinline preload="metadata">
+                        <source src="VideoProyecto/proyecto_4_wpp/videon8nwpp.mp4" type="video/mp4">
+                    </video>
+                    <img loading="lazy" src="VideoProyecto/proyecto_4_wpp/portada.jpeg" alt="WhatsApp Agent Cover">
+                </div>
+                <div class="mt-8 flex flex-col">
+                    <div class="flex justify-between items-baseline mb-3">
+                        <span class="project-client font-label text-[10px] font-bold text-black/40 uppercase tracking-[0.2em]">
+                            <span class="lang-es">Cargando Cliente...</span>
+                            <span class="lang-en hidden">Loading Client...</span>
+                        </span>
+                        <span class="project-tag font-label text-[9px] text-black/30 tracking-widest uppercase">04 / AGENTE WHATSAPP</span>
+                    </div>
+                    <h3 class="project-title font-headline text-2xl lg:text-lg xl:text-xl font-black text-black uppercase tracking-tight mb-4">
+                        <span class="lang-es">Cargando Proyecto...</span>
+                        <span class="lang-en hidden">Loading Project...</span>
+                    </h3>
+                    <p class="project-desc font-body text-black/60 text-sm leading-relaxed tracking-wide">
+                        <span class="lang-es">Cargando descripción...</span>
+                        <span class="lang-en hidden">Loading description...</span>
+                    </p>
+                    
+                    <!-- Collapsible Details Panel -->
+                    <div class="project-details-panel">
+                        <div class="pt-8 pb-4 space-y-6 border-t border-black/5 mt-6">
+                            <div>
+                                <h4 class="font-label text-[10px] font-bold uppercase tracking-[0.2em] text-black mb-3">
+                                    <span class="lang-es">Capacidades Clave</span>
+                                    <span class="lang-en hidden">Key Capabilities</span>
+                                </h4>
+                                <ul class="project-capabilities list-none text-xs text-black/50 space-y-2 leading-relaxed">
+                                    <!-- Filled by JS -->
+                                </ul>
+                            </div>
+                            <div class="project-adaptability-container">
+                                <h4 class="project-adaptability-title font-label text-[10px] font-bold uppercase tracking-[0.2em] text-black mb-3">
+                                    <!-- Filled by JS -->
+                                </h4>
+                                <p class="project-adaptability text-xs text-black/50 leading-relaxed">
+                                    <!-- Filled by JS -->
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button class="project-expand-btn self-start text-left font-label text-[10px] font-bold uppercase tracking-[0.2em] text-black/40 hover:text-black transition-all duration-300 flex items-center gap-1.5 mt-6">
+                        <span class="btn-text lang-es">Ver detalles</span>
+                        <span class="btn-text lang-en hidden">View details</span>
+                        <span class="material-symbols-outlined text-sm font-light">expand_more</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- Automatizaciones Section -->
+<section class="py-32 bg-white border-t border-black/5" id="automatizaciones">
+<div class="container mx-auto px-8 mb-16 md:pl-24">
+<h2 class="font-headline text-5xl md:text-7xl font-black text-black tracking-tighter uppercase mb-2">
+<span class="lang-es">Automatizaciones</span>
+<span class="lang-en hidden">Automations</span>
+</h2>
+<div class="font-label text-xs tracking-[0.3em] text-black/40 uppercase font-bold flex justify-between items-center">
+<div>
+<span class="lang-es">05 / Flujos Interactivos n8n</span>
+<span class="lang-en hidden">05 / Interactive n8n Flows</span>
+</div>
+<!-- Navigation Controls -->
+<div class="flex gap-4 pr-4">
+<button class="w-10 h-10 border border-black/10 hover:border-black flex items-center justify-center transition-colors" id="n8n-prev">
+<span class="material-symbols-outlined text-lg">arrow_back</span>
+</button>
+<button class="w-10 h-10 border border-black/10 hover:border-black flex items-center justify-center transition-colors" id="n8n-next">
+<span class="material-symbols-outlined text-lg">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<div class="max-w-[1200px] mx-auto px-8 overflow-hidden">
+<div class="slider-container overflow-hidden">
+<div class="slider-track" id="n8n-slider-track">
+<!-- Slide 1: Agente Omnicanal WhatsApp (Wppn8n) -->
+<div class="slider-slide">
+<!-- Pestañas de sub-flujos -->
+<div class="flex gap-2 mb-6 md:pl-12">
+<button class="n8n-tab-btn px-5 py-2 text-[10px] font-bold uppercase tracking-widest bg-black text-white transition-all border border-black" onclick="switchN8nTab(this, 'wppn8n-flow-1')">
+<span class="lang-es">1. Mapeo y Enciclopedia</span>
+<span class="lang-en hidden">1. Map &amp; Encyclopedia</span>
+</button>
+<button class="n8n-tab-btn px-5 py-2 text-[10px] font-bold uppercase tracking-widest bg-white text-black/50 border border-black/10 hover:text-black hover:border-black transition-all" onclick="switchN8nTab(this, 'wppn8n-flow-2')">
+<span class="lang-es">2. Chatbot Agente</span>
+<span class="lang-en hidden">2. Chatbot Agent</span>
+</button>
+</div>
+<!-- Flujo 1: Mapeo y Enciclopedia (Canvas Blanco) -->
+<div class="wppn8n-flow-1 n8n-flow-container mb-8">
+<div class="relative w-full h-auto inline-block border border-black/5" style="background-color: #f7f7fa;">
+<img loading="lazy" alt="n8n WhatsApp Encyclopedia Workflow" class="w-full h-auto block select-none" src="FlujosN8N/Wppn8n/FLUJOWPP1.PNG"/>
+<!-- Overlays Row 1 -->
+<div class="nodo-n8n-overlay" data-node-desc-en="Fires the company data extraction when the form is submitted." data-node-desc-es="Trigger de inicio al enviar el formulario con la URL de la marca." data-node-title="Disparador Formulario" style="left: 20.608%; top: 35.039%; width: 4.187%; height: 10.039%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Crawl and map domain URLs using Firecrawl." data-node-desc-es="Rastrea y mapea las URLs de la empresa usando Firecrawl." data-node-title="Mapear URLs Web" style="left: 31.034%; top: 35.039%; width: 4.187%; height: 10.039%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Splits the list of company URLs to process sequentially." data-node-desc-es="Divide la lista de URLs para procesar de forma secuencial y paralela." data-node-title="Dividir URLs" style="left: 41.544%; top: 35.039%; width: 4.105%; height: 10.039%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Filters heavy media files like images and videos." data-node-desc-es="Filtra archivos de imagen y videos pesados no deseados." data-node-title="Excluir Archivos Multimedia" style="left: 57.143%; top: 35.039%; width: 4.187%; height: 10.039%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Scrapes descriptive text from the current subpage." data-node-desc-es="Raspa y extrae el texto de la subpágina procesada." data-node-title="Scrape URL" style="left: 74.548%; top: 35.039%; width: 4.187%; height: 10.039%;"></div>
+<!-- Overlays Row 2 -->
+<div class="nodo-n8n-overlay" data-node-desc-en="Excludes broken pages or load errors." data-node-desc-es="Filtra páginas rotas o con errores de carga." data-node-title="Filtrar Errores" style="left: 20.608%; top: 60.039%; width: 4.187%; height: 10.039%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Groups all scraped pages." data-node-desc-es="Agrupa todas las respuestas de las subpáginas raspadas." data-node-title="Agregar" style="left: 31.034%; top: 60.039%; width: 4.187%; height: 10.039%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Prepares the data for the agent prompt." data-node-desc-es="Define los datos para el prompt del agente." data-node-title="Establecer Contenido Scrape" style="left: 41.544%; top: 60.039%; width: 4.105%; height: 10.039%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="LLM Agent analyzing clean website info to draft structured FAQs." data-node-desc-es="Agente LLM que analiza los datos y redacta el manual de preguntas y respuestas oficiales." data-node-title="Construir Enciclopedia" style="left: 57.143%; top: 60.039%; width: 10.920%; height: 10.039%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Saves the generated encyclopedia in the local database." data-node-desc-es="Almacena el resultado de la enciclopedia generada en la base de datos." data-node-title="Establecer Resultado Enciclopedia" style="left: 74.548%; top: 60.039%; width: 4.187%; height: 10.039%;"></div>
+<!-- Model Sub-node -->
+<div class="nodo-n8n-overlay nodo-n8n-overlay-circle" data-node-desc-en="Language model used for data curation and ordering." data-node-desc-es="Modelo de lenguaje utilizado para la curaduría y ordenamiento." data-node-title="Gemini Pro" style="left: 60.8%; top: 78.0%; width: 3.3%; height: 8.0%;"></div>
+</div>
+</div>
+<!-- Flujo 2: WhatsApp Chatbot Agente (Canvas Teal) -->
+<div class="wppn8n-flow-2 n8n-flow-container hidden mb-8">
+<div class="relative w-full h-auto inline-block border border-black/5" style="background-color: #f7f7fa;">
+<img loading="lazy" alt="n8n WhatsApp Chatbot Workflow" class="w-full h-auto block select-none" src="FlujosN8N/Wppn8n/FLUJO2WPP.png"/>
+<!-- Overlays Row 1 -->
+<div class="nodo-n8n-overlay" data-node-desc-en="Fires upon receiving messages on official WhatsApp accounts." data-node-desc-es="Trigger de entrada de mensaje de WhatsApp." data-node-title="Disparador de Mensaje" style="left: 7.865%; top: 42.870%; width: 6.042%; height: 10.648%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Fires upon receiving messages in direct chat sessions." data-node-desc-es="Se activa al recibir mensajes en sesiones de chat directo." data-node-title="Mensaje Chat Recibido" style="left: 7.812%; top: 65.556%; width: 6.094%; height: 10.833%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="AI Agent that processes the query using memory and searching the encyclopedia." data-node-desc-es="Agente de IA cognitivo que procesa la consulta usando la memoria y buscando en la enciclopedia." data-node-title="AI Agente" style="left: 39.792%; top: 38.241%; width: 16.146%; height: 10.833%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Sends the final response curated by the agent back to the customer's WhatsApp chat." data-node-desc-es="Envía la respuesta final curada por el agente de vuelta al chat de WhatsApp del cliente." data-node-title="Enviar Mensaje Respuesta" style="left: 69.323%; top: 42.870%; width: 6.042%; height: 10.648%;"></div>
+<!-- Overlays Row 2 Resources -->
+<div class="nodo-n8n-overlay nodo-n8n-overlay-circle" data-node-desc-en="Language model used for conversational reasoning." data-node-desc-es="Modelo de lenguaje conversacional del agente." data-node-title="Gemini Pro" style="left: 34.3%; top: 67.0%; width: 4.2%; height: 7.5%;"></div>
+<div class="nodo-n8n-overlay nodo-n8n-overlay-circle" data-node-desc-en="Retains the contextual thread and previous messages of the chat session." data-node-desc-es="Mantiene el hilo contextual y los mensajes anteriores de la sesión de chat." data-node-title="Memoria" style="left: 41.8%; top: 67.0%; width: 4.2%; height: 7.5%;"></div>
+<div class="nodo-n8n-overlay nodo-n8n-overlay-circle" data-node-desc-en="Tool running logical reasoning of the chatbot." data-node-desc-es="Herramienta cognitiva de razonamiento lógico." data-node-title="Pensar" style="left: 49.3%; top: 67.0%; width: 4.2%; height: 7.5%;"></div>
+</div>
+</div>
+<!-- Info Text Slide 1 -->
+<div class="md:pl-12">
+<h3 class="font-headline text-2xl md:text-3xl font-black text-black uppercase tracking-tight mb-4">
+<span class="lang-es">Agente Conversacional Omnicanal para WhatsApp con Base de Conocimientos Avanzada</span>
+<span class="lang-en hidden">Omnichannel Conversational Agent for WhatsApp with Advanced Knowledge Base</span>
+</h3>
+<p class="font-body text-black/60 text-sm md:text-base leading-relaxed uppercase tracking-wider max-w-4xl">
+<span class="lang-es">Ecosistema automatizado en n8n diseñado para implementar canales de atención al cliente hiperpersonalizados y autónomos mediante Inteligencia Artificial. El sistema integra dos componentes fundamentales: por un lado, un flujo de extracción y curaduría de datos, que mapea sitios web, filtra archivos multimedia y automatiza el scraping estructurado para construir una "enciclopedia" o base de conocimientos empresarial libre de errores; por el otro, un motor conversacional, el cual actúa como un Agente de WhatsApp que se dispara ante mensajes entrantes, gestionando de forma inteligente la memoria de la conversación y herramientas avanzadas de razonamiento (pensar). Una infraestructura escalable ideal para resolver consultas complejas en tiempo real, garantizando respuestas precisas alineadas con la información oficial de la compañía.</span>
+<span class="lang-en hidden">Automated ecosystem in n8n designed to implement hyper-personalized and autonomous customer service channels using Artificial Intelligence. The system integrates two fundamental components: a data extraction and curation flow that maps websites, filters multimedia files, and automates structured scraping to build an error-free corporate encyclopedia/knowledge base; and a conversational engine acting as a WhatsApp Agent triggered by incoming messages, intelligently managing conversation memory and advanced reasoning tools (thinking). A scalable infrastructure ideal for resolving complex queries in real time, guaranteeing accurate responses aligned with the company's official information.</span>
+</p>
+</div>
+</div>
+<!-- Slide 2: Atención por Email con IA (Gmailn8n) -->
+<div class="slider-slide">
+<!-- Pestañas de sub-flujos -->
+<div class="flex gap-2 mb-6 md:pl-12">
+<button class="n8n-tab-btn px-5 py-2 text-[10px] font-bold uppercase tracking-widest bg-black text-white transition-all border border-black" onclick="switchN8nTab(this, 'gmailn8n-flow-1')">
+<span class="lang-es">1. Base de Conocimientos</span>
+<span class="lang-en hidden">1. Knowledge Base</span>
+</button>
+<button class="n8n-tab-btn px-5 py-2 text-[10px] font-bold uppercase tracking-widest bg-white text-black/50 border border-black/10 hover:text-black hover:border-black transition-all" onclick="switchN8nTab(this, 'gmailn8n-flow-2')">
+<span class="lang-es">2. Agente de Gmail</span>
+<span class="lang-en hidden">2. Gmail Agent</span>
+</button>
+</div>
+<!-- Flujo 1: Crear base de conocimientos (Canvas Verde) -->
+<div class="gmailn8n-flow-1 n8n-flow-container mb-8">
+<div class="relative w-full h-auto inline-block border border-black/5" style="background-color: #f7f7fa;">
+<img loading="lazy" alt="n8n Knowledge Base Workflow" class="w-full h-auto block select-none" src="FlujosN8N/Gmailn8n/Gmailn8nflujo1.jpeg"/>
+<!-- Overlays Row 1 -->
+<div class="nodo-n8n-overlay" data-node-desc-en="Workflow trigger activated when the domain form is submitted." data-node-desc-es="Trigger de inicio del flujo al recibir el formulario con el dominio." data-node-title="Activador de Formulario" style="left: 13.125%; top: 28.667%; width: 4.500%; height: 8.111%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Uses Firecrawl to extract and list all subpages of the domain." data-node-desc-es="Utiliza Firecrawl para extraer y listar todas las subpáginas del dominio." data-node-title="Mapear URLs" style="left: 24.375%; top: 28.556%; width: 4.625%; height: 8.222%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Starts batch scraping of the mapped URLs using Firecrawl." data-node-desc-es="Inicia el scraping en lote (batch) de las URLs mapeadas mediante Firecrawl." data-node-title="Iniciar Raspado en Lote" style="left: 36.500%; top: 28.556%; width: 4.625%; height: 8.222%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Timed pause to allow Firecrawl to complete bulk scraping." data-node-desc-es="Pausa temporizada para permitir que Firecrawl complete el scraping masivo." data-node-title="Esperar Límite" style="left: 47.812%; top: 28.556%; width: 4.625%; height: 8.222%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Queries Firecrawl for the status of the batch scraping process." data-node-desc-es="Consulta a Firecrawl el estado de avance del procesamiento en lote." data-node-title="Obtener Estado Scrap" style="left: 59.938%; top: 28.556%; width: 4.625%; height: 8.222%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Logical check: if finished it continues, otherwise it loops back to wait." data-node-desc-es="Control lógico: si terminó continúa, si no, vuelve al nodo de espera." data-node-title="Verificar Estado" style="left: 72.062%; top: 34.333%; width: 4.625%; height: 8.222%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Extracts and unifies the consolidated text scraped from the website." data-node-desc-es="Extrae y unifica el texto consolidado obtenido del scraping del sitio." data-node-title="Establecer Resultado Scrap" style="left: 85.000%; top: 35.778%; width: 4.625%; height: 8.222%;"></div>
+<!-- Overlays Row 2 -->
+<div class="nodo-n8n-overlay" data-node-desc-en="LLM Agent classifying and structuring website info into an encyclopedia format." data-node-desc-es="Agente LLM que clasifica y estructura la información del sitio en formato de enciclopedia." data-node-title="Construir Base de Conocimientos" style="left: 13.062%; top: 57.333%; width: 11.125%; height: 8.222%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Converts Markdown formatted text into structured HTML code." data-node-desc-es="Transforma el texto Markdown generado por el agente a código estructurado HTML." data-node-title="Convertir a HTML" style="left: 36.500%; top: 57.333%; width: 4.625%; height: 8.222%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Prepares configurations for the Google Doc creation." data-node-desc-es="Configura las variables de configuración para el documento de Google Docs." data-node-title="Establecer Google Doc" style="left: 47.812%; top: 57.333%; width: 4.625%; height: 8.222%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="JavaScript compiling HTML content into HTTP request parameters." data-node-desc-es="JavaScript que compila el contenido HTML en los parámetros de la petición HTTP." data-node-title="Construir Petición Google Docs" style="left: 59.938%; top: 57.333%; width: 4.625%; height: 8.222%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Makes an HTTP request to the Google Docs API to write the document." data-node-desc-es="Realiza una petición HTTP a la API de Google Docs para escribir el documento." data-node-title="Crear Google Doc" style="left: 72.062%; top: 57.333%; width: 4.625%; height: 8.222%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Confirms and returns the final link of the generated knowledge base." data-node-desc-es="Confirma y retorna el enlace final de la base de conocimientos generada." data-node-title="Establecer Resultado" style="left: 85.000%; top: 57.333%; width: 4.562%; height: 8.222%;"></div>
+<!-- Model Sub-node -->
+<div class="nodo-n8n-overlay nodo-n8n-overlay-circle" data-node-desc-en="Language model used by the agent to analyze and consolidate topics." data-node-desc-es="Modelo de lenguaje utilizado por el agente para analizar y consolidar los temas." data-node-title="Gemini Pro" style="left: 13.062%; top: 74.667%; width: 3.812%; height: 6.667%;"></div>
+</div>
+</div>
+<!-- Flujo 2: Agente de Gmail (Canvas Amarillo) -->
+<div class="gmailn8n-flow-2 n8n-flow-container hidden mb-8">
+<div class="relative w-full h-auto inline-block border border-black/5" style="background-color: #f7f7fa;">
+<img loading="lazy" alt="n8n Gmail Agent Workflow" class="w-full h-auto block select-none" src="FlujosN8N/Gmailn8n/Gmailn8nFlujo2.jpeg"/>
+<!-- Overlays Row 1 -->
+<div class="nodo-n8n-overlay" data-node-desc-en="Gmail trigger activated instantly upon receiving incoming emails." data-node-desc-es="Trigger de Gmail que se activa instantáneamente ante correos entrantes." data-node-title="Disparador Correo Recibido" style="left: 28.125%; top: 37.222%; width: 5.188%; height: 9.222%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Autonomous AI agent orchestrating email reading, tool calling, and mail sending." data-node-desc-es="Agente autónomo de IA que orquesta la lectura de correos, llamadas a herramientas y envío de mails." data-node-title="Agente de Gmail" style="left: 44.500%; top: 37.222%; width: 12.500%; height: 9.222%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Clean execution termination when no automated response is required." data-node-desc-es="Fin de ejecución limpia cuando no se requiere respuesta automatizada." data-node-title="Sin Operación" style="left: 64.438%; top: 37.222%; width: 5.188%; height: 9.222%;"></div>
+<!-- Overlays Row 2 Resources -->
+<div class="nodo-n8n-overlay nodo-n8n-overlay-circle" data-node-desc-en="Foundation model empowering the Agent's intelligence and conversational skills." data-node-desc-es="Modelo fundacional que dota de inteligencia y capacidad conversacional al Agente." data-node-title="Gemini Pro Agente" style="left: 28.125%; top: 63.222%; width: 4.250%; height: 7.444%;"></div>
+<div class="nodo-n8n-overlay nodo-n8n-overlay-circle" data-node-desc-en="Cognitive tool allowing the agent to structure logical reasoning before acting." data-node-desc-es="Herramienta cognitiva para que el agente estructure el razonamiento lógico antes de actuar." data-node-title="Pensar" style="left: 41.750%; top: 63.222%; width: 4.312%; height: 7.556%;"></div>
+<div class="nodo-n8n-overlay nodo-n8n-overlay-circle" data-node-desc-en="Tool allowing the agent to read the official consolidated documentation." data-node-desc-es="Herramienta que permite al agente leer la documentación oficial consolidada." data-node-title="Obtener Base de Conocimientos" style="left: 48.125%; top: 63.222%; width: 4.250%; height: 7.444%;"></div>
+<div class="nodo-n8n-overlay nodo-n8n-overlay-circle" data-node-desc-en="Tool to dispatch the drafted response email." data-node-desc-es="Herramienta para despachar el correo electrónico de respuesta redactado." data-node-title="Enviar Correo" style="left: 57.188%; top: 63.222%; width: 4.312%; height: 7.444%;"></div>
+<div class="nodo-n8n-overlay nodo-n8n-overlay-circle" data-node-desc-en="Tool to append audit details into the spreadsheet." data-node-desc-es="Herramienta para añadir los detalles de auditoría en la hoja de cálculo." data-node-title="Registrar Mensaje" style="left: 64.438%; top: 63.222%; width: 4.250%; height: 7.444%;"></div>
+</div>
+</div>
+<!-- Info Text Slide 2 -->
+<div class="md:pl-12">
+<h3 class="font-headline text-2xl md:text-3xl font-black text-black uppercase tracking-tight mb-4">
+<span class="lang-es">Sistema Avanzado de Gestión del Conocimiento y Agente de Atención por Email con IA</span>
+<span class="lang-en hidden">Advanced Knowledge Management System and Email Support Agent with AI</span>
+</h3>
+<p class="font-body text-black/60 text-sm md:text-base leading-relaxed uppercase tracking-wider max-w-4xl">
+<span class="lang-es">Ecosistema de automatización en n8n diseñado para centralizar la información institucional y automatizar la atención al cliente por correo electrónico mediante agentes inteligentes. El sistema consta de dos módulos integrados: el primero, realiza un scraping masivo y estructurado del sitio web de la empresa para que un LLM procese y convierta la información en una base de conocimientos dinámica almacenada. El segundo módulo, actúa como un Agente de Mail autónomo que se activa ante correos entrantes, analiza el mensaje consultando la base de conocimientos previamente generada, redacta y envía respuestas personalizadas, y registra cada interacción en una hoja de calculo. Una solución integral para garantizar respuestas inmediatas, precisas y reducir drásticamente la carga operativa de soporte.</span>
+<span class="lang-en hidden">n8n automation ecosystem designed to centralize institutional information and automate customer service via email using intelligent agents. The system consists of two integrated modules: the first performs structured scraping of the company website for an LLM to process and convert the information into a dynamic knowledge base. The second module acts as an autonomous Email Agent triggered by incoming emails, analyzing messages by querying the previously generated knowledge base, drafting and sending personalized responses, and logging every interaction in a spreadsheet. An integral solution to guarantee immediate, precise responses and drastically reduce the support workload.</span>
+</p>
+</div>
+</div>
+<!-- Slide 3: eCommerce Multimedia (Ecommercen8n) -->
+<div class="slider-slide">
+<!-- Pestañas de sub-flujos -->
+<div class="flex gap-2 mb-6 md:pl-12">
+<button class="n8n-tab-btn px-5 py-2 text-[10px] font-bold uppercase tracking-widest bg-black text-white transition-all border border-black cursor-default">
+<span class="lang-es">1. Crear Catálogo Multimedia</span>
+<span class="lang-en hidden">1. Create Multimedia Catalog</span>
+</button>
+</div>
+<!-- Flujo 1: Generador de Activos de Productos (Canvas Verde) -->
+<div class="ecommercen8n-flow-1 n8n-flow-container mb-8">
+<div class="relative w-full h-auto inline-block border border-black/5" style="background-color: #f7f7fa;">
+<img loading="lazy" alt="n8n eCommerce Workflow" class="w-full h-auto block select-none" src="FlujosN8N/Ecommercen8n/FlujoEcommerce1.jpeg"/>
+<!-- Overlays Row 1 -->
+<div class="nodo-n8n-overlay" data-node-desc-en="Fires upon receiving the form with details and URLs of the new product." data-node-desc-es="Se activa al recibir el formulario con los detalles y URLs del nuevo producto." data-node-title="Disparador Formulario" style="left: 2.125%; top: 24.444%; width: 3.875%; height: 6.889%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Uses web scraping to extract product technical specs, title, and price." data-node-desc-es="Utiliza scraping para extraer información técnica, título y precio del producto." data-node-title="Scrape Página de Producto" style="left: 14.250%; top: 24.556%; width: 3.812%; height: 6.778%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="HTTP request to download the product base image without background." data-node-desc-es="Petición HTTP para descargar la imagen base del producto sin fondo." data-node-title="Obtener Imagen" style="left: 24.312%; top: 24.556%; width: 3.875%; height: 6.778%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Encodes the downloaded binary image file into Base64 format." data-node-desc-es="Codifica el archivo binario de la imagen descargada en Base64." data-node-title="A Base64" style="left: 34.438%; top: 24.556%; width: 3.812%; height: 6.778%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Structures the variables for the prompt that will generate the themed canvas." data-node-desc-es="Estructura las variables para el prompt que generará el lienzo temático." data-node-title="Construir Prompt de Canvas" style="left: 45.188%; top: 24.556%; width: 3.875%; height: 6.778%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Calls Gemini API to generate the commercial canvas background." data-node-desc-es="Llama a la API de Gemini para generar el fondo estético del lienzo comercial." data-node-title="Generar Lienzo de Imagen" style="left: 55.250%; top: 24.556%; width: 3.875%; height: 6.778%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Maps and structures the canvas Base64 image response." data-node-desc-es="Mapea y estructura la respuesta de imagen Base64 del lienzo." data-node-title="Establecer Resultado de Lienzo" style="left: 65.375%; top: 24.556%; width: 3.812%; height: 6.778%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Decodes the Base64 into a real binary image file." data-node-desc-es="Decodifica el Base64 en archivo binario de imagen real." data-node-title="Convertir Lienzo a Binario" style="left: 76.812%; top: 24.556%; width: 3.875%; height: 6.778%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Saves the empty design canvas in Google Drive." data-node-desc-es="Guarda el lienzo vacío de diseño en Google Drive." data-node-title="Subir Lienzo" style="left: 88.250%; top: 24.556%; width: 3.812%; height: 6.778%;"></div>
+<!-- Overlays Row 2 -->
+<div class="nodo-n8n-overlay" data-node-desc-en="JavaScript code structuring individual image variation prompts." data-node-desc-es="Código JavaScript que estructura prompts individuales de variación de imagen." data-node-title="Construir Prompts de Variación" style="left: 14.250%; top: 44.889%; width: 3.812%; height: 6.778%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Loop that iterates over the list of prompts to generate variations." data-node-desc-es="Bucle (loop) que itera sobre la lista de prompts para generar las variaciones." data-node-title="Iterar Prompts" style="left: 24.312%; top: 44.889%; width: 3.875%; height: 6.778%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Calls Google Cloud's Imagen API to blend the product into the canvas." data-node-desc-es="Llama a la API de Imagen de Google Cloud para insertar el producto en el lienzo." data-node-title="Generar Imagen de Producto" style="left: 45.188%; top: 43.667%; width: 3.812%; height: 6.778%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Extracts and stores the Base64 string of the final product image." data-node-desc-es="Extrae y almacena la cadena Base64 de la imagen final del producto." data-node-title="Establecer Resultado de Imagen" style="left: 55.250%; top: 43.667%; width: 3.875%; height: 6.778%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Converts final image Base64 to binary file." data-node-desc-es="Convierte la cadena Base64 de la imagen final a un archivo binario." data-node-title="Convertir Resultado a Binario" style="left: 65.375%; top: 43.667%; width: 3.812%; height: 6.778%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Uploads the final refined product image to Google Drive." data-node-desc-es="Sube la imagen final refinada del producto a Google Drive." data-node-title="Subir Imagen de Resultado" style="left: 76.812%; top: 43.667%; width: 3.812%; height: 6.778%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Updates variables at the end of the iteration." data-node-desc-es="Modifica las variables al final de la iteración para marcarla como completada." data-node-title="Establecer Resultado Final" style="left: 88.250%; top: 43.667%; width: 3.812%; height: 6.778%;"></div>
+<!-- Overlays Row 3 -->
+<div class="nodo-n8n-overlay" data-node-desc-en="Aggregates the multimedia assets generated in parallel." data-node-desc-es="Reagrupa los activos multimedia generados de forma paralela." data-node-title="Agregar Resultados" style="left: 14.250%; top: 67.556%; width: 3.875%; height: 6.889%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Structures the directive and storyboard for the AI video renderer." data-node-desc-es="Estructura la directiva y guion gráfico (storyboard) para el renderizador de video de IA." data-node-title="Construir Prompt de Video" style="left: 24.312%; top: 67.556%; width: 3.875%; height: 6.889%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Starts the interactive ad video generation using Luma/Runway API." data-node-desc-es="Inicia la generación de video publicitario interactivo usando la API de Luma/Runway." data-node-title="Generar Video" style="left: 34.438%; top: 67.556%; width: 3.812%; height: 6.889%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="15-second active delay timer while the video renders." data-node-desc-es="Temporizador de espera activa (delay) de 15 segundos mientras se renderiza el video." data-node-title="Esperar" style="left: 45.188%; top: 67.556%; width: 3.812%; height: 6.889%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Queries the API to verify if the video rendering has finished." data-node-desc-es="Consulta a la API para verificar si el renderizado del video ha finalizado." data-node-title="Obtener Estado" style="left: 55.250%; top: 67.556%; width: 3.875%; height: 6.889%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Conditional node branching based on rendering completion status." data-node-desc-es="Nodo condicional que bifurca el flujo según el estado del renderizado." data-node-title="Verificar Respuesta" style="left: 65.375%; top: 67.556%; width: 3.812%; height: 6.889%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Downloads the completed ad video in MP4 format." data-node-desc-es="Descarga el video publicitario finalizado en formato MP4." data-node-title="Descargar Video" style="left: 76.812%; top: 66.444%; width: 3.875%; height: 6.778%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Stores the final promotional video in Google Drive." data-node-desc-es="Almacena el video promocional final en la carpeta correspondiente de Google Drive." data-node-title="Subir Video de Salida" style="left: 88.250%; top: 66.444%; width: 3.812%; height: 6.778%;"></div>
+</div>
+</div>
+<!-- Info Text Slide 3 -->
+<div class="md:pl-12">
+<h3 class="font-headline text-2xl md:text-3xl font-black text-black uppercase tracking-tight mb-4">
+<span class="lang-es">Generador Automatizado de imágenes y videos de productos para eCommerce con IA</span>
+<span class="lang-en hidden">AI-Powered Automated Product Image and Video Generator for eCommerce</span>
+</h3>
+<p class="font-body text-black/60 text-sm md:text-base leading-relaxed uppercase tracking-wider max-w-4xl">
+<span class="lang-es">Ecosistema de automatización avanzada en n8n diseñado para transformar la carga de productos en un proceso de creación multimedia automatizado a gran escala. A partir de un simple formulario, el flujo realiza web scraping de la página del producto para extraer sus datos e imágenes base, procesándolos mediante Inteligencia Artificial generativa. El sistema opera en tres niveles paralelos: genera lienzos de diseño optimizados, itera de forma inteligente para crear múltiples variaciones de imágenes comerciales del producto y produce contenido en video de manera autónoma, almacenando todos los activos finales listos para canales de venta. Una solución clave para reducir drásticamente el time-to-market y escalar la producción de contenido visual en catálogos digitales.</span>
+<span class="lang-en hidden">Advanced automation ecosystem in n8n designed to transform product uploading into a large-scale automated multimedia creation process. From a simple form, the workflow performs web scraping of the product page to extract its base data and images, processing them using generative Artificial Intelligence. The system operates on three parallel levels: it generates optimized design canvases, intelligently iterates to create multiple variations of commercial product images, and produces video content autonomously, storing all final assets ready for sales channels. A key solution to drastically reduce time-to-market and scale the production of visual content in digital catalogs.</span>
+</p>
+</div>
+</div>
+<!-- Slide 4: Content Marketing (Briefn8n) -->
+<div class="slider-slide">
+<!-- Pestañas de sub-flujos -->
+<div class="flex gap-2 mb-6 md:pl-12">
+<button class="n8n-tab-btn px-5 py-2 text-[10px] font-bold uppercase tracking-widest bg-black text-white transition-all border border-black" onclick="switchN8nTab(this, 'briefn8n-flow-1')">
+<span class="lang-es">1. Mapear Pautas</span>
+<span class="lang-en hidden">1. Map Guidelines</span>
+</button>
+<button class="n8n-tab-btn px-5 py-2 text-[10px] font-bold uppercase tracking-widest bg-white text-black/50 border border-black/10 hover:text-black hover:border-black transition-all" onclick="switchN8nTab(this, 'briefn8n-flow-2')">
+<span class="lang-es">2. Anuncios y Videos</span>
+<span class="lang-en hidden">2. Ads &amp; Videos</span>
+</button>
+</div>
+<!-- Flujo 1: Build Brand Guidelines (Canvas Púrpura) -->
+<div class="briefn8n-flow-1 n8n-flow-container mb-8">
+<div class="relative w-full h-auto inline-block border border-black/5" style="background-color: #f7f7fa;">
+<img loading="lazy" alt="n8n Brand Guidelines Workflow" class="w-full h-auto block select-none" src="FlujosN8N/Briefn8n/Briefflujon8n2.jpeg"/>
+<!-- Overlays Row 1 -->
+<div class="nodo-n8n-overlay" data-node-desc-en="Starts the workflow when a new product or brand URL is submitted via the form." data-node-desc-es="Inicia el flujo al ingresar un nuevo producto o URL de marca en el formulario." data-node-title="Disparador Formulario" style="left: 11.688%; top: 35.111%; width: 3.938%; height: 7.111%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Crawls and identifies all URLs and subpages of the brand domain." data-node-desc-es="Rastrea e identifica todas las URLs y subpáginas del dominio de la marca." data-node-title="Mapear Sitio Web" style="left: 24.250%; top: 35.111%; width: 4.000%; height: 7.111%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Splits the list of URLs to process each independently." data-node-desc-es="Separa la lista de URLs para procesar cada una de forma independiente." data-node-title="Dividir URLs" style="left: 37.500%; top: 35.111%; width: 4.000%; height: 7.111%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Extracts text and HTML content from each subpage of the brand." data-node-desc-es="Extrae el texto y contenido HTML de cada subpágina de la marca." data-node-title="Scrape URLs" style="left: 49.375%; top: 35.111%; width: 4.000%; height: 7.111%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Regroups scraped content from subpages into a single data block." data-node-desc-es="Reagrupa los contenidos extraídos de las subpáginas en un bloque único de datos." data-node-title="Agregar URLs" style="left: 61.312%; top: 35.111%; width: 4.000%; height: 7.111%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Scrapes the homepage in detail to extract core brand identity." data-node-desc-es="Realiza un raspado detallado de la página de inicio para obtener la identidad de la marca." data-node-title="Scrape Home" style="left: 72.500%; top: 35.111%; width: 4.000%; height: 7.111%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Structures the instructions the LLM will use to write the guidelines." data-node-desc-es="Estructura las instrucciones que utilizará el modelo de lenguaje para escribir las pautas." data-node-title="Construir Prompt de Pautas" style="left: 85.062%; top: 35.111%; width: 4.000%; height: 7.111%;"></div>
+<!-- Overlays Row 2 -->
+<div class="nodo-n8n-overlay" data-node-desc-en="AI Agent that drafts and structures the official brand guidelines." data-node-desc-es="Agente de IA que redacta y estructura las directrices oficiales de la marca." data-node-title="Escribir Pautas" style="left: 11.688%; top: 57.444%; width: 9.562%; height: 7.111%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Converts Markdown format generated by the agent into structured HTML." data-node-desc-es="Transforma el formato Markdown generado por el agente a código estructurado HTML." data-node-title="Convertir HTML" style="left: 37.500%; top: 57.444%; width: 4.000%; height: 7.111%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Configures the name and folder of the final Google Drive document." data-node-desc-es="Configura el nombre y carpeta del documento final de Google Drive." data-node-title="Establecer Google Doc" style="left: 49.438%; top: 57.444%; width: 3.938%; height: 7.111%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Compiles and formats API request data for the document creation." data-node-desc-es="Compila y formatea los datos de la llamada API para la creación del documento." data-node-title="Construir Petición" style="left: 61.312%; top: 57.444%; width: 4.000%; height: 7.111%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Sends the API request to create the Google Doc containing the brand guidelines." data-node-desc-es="Envía la petición final mediante API para crear el Google Doc con las pautas de marca." data-node-title="Crear Google Doc" style="left: 72.500%; top: 57.444%; width: 4.000%; height: 7.111%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Saves and confirms the document creation, returning the final link." data-node-desc-es="Almacena y confirma la creación del documento retornando el enlace final." data-node-title="Establecer Resultado" style="left: 85.062%; top: 57.444%; width: 4.000%; height: 7.111%;"></div>
+<!-- Resource Circle -->
+<div class="nodo-n8n-overlay nodo-n8n-overlay-circle" data-node-desc-en="Language model used by the agent to analyze and write the guidelines document." data-node-desc-es="Modelo de lenguaje utilizado por el agente para analizar y escribir el documento de pautas." data-node-title="Gemini Pro Model" style="left: 38.250%; top: 87.444%; width: 3.312%; height: 5.778%;"></div>
+</div>
+</div>
+<!-- Flujo 2: Generación de videos Ads (Canvas Naranja) -->
+<div class="briefn8n-flow-2 n8n-flow-container hidden mb-8">
+<div class="relative w-full h-auto inline-block border border-black/5" style="background-color: #f7f7fa;">
+<img loading="lazy" alt="n8n Ad Video Generation Workflow" class="w-full h-auto block select-none" src="FlujosN8N/Briefn8n/Briefflujon8n1.jpeg"/>
+<!-- Overlays Row 1 -->
+<div class="nodo-n8n-overlay" data-node-desc-en="Trigger activated once the guidelines are ready to initiate ad generation." data-node-desc-es="Trigger que se activa una vez creadas las pautas para iniciar los anuncios." data-node-title="Disparador Generar Anuncios" style="left: 11.500%; top: 43.667%; width: 4.000%; height: 7.111%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Encodes incoming media files into Base64 text strings." data-node-desc-es="Codifica los archivos multimedia de origen en cadenas de texto Base64." data-node-title="Convertir a Base64" style="left: 24.250%; top: 43.667%; width: 4.062%; height: 7.111%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Reads and downloads the identity manual from the previously created Google Doc." data-node-desc-es="Lee y descarga el manual de identidad del Google Doc generado anteriormente." data-node-title="Obtener Pautas" style="left: 36.312%; top: 43.556%; width: 4.062%; height: 7.222%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Integrates the brand manual with product details to build the final prompt." data-node-desc-es="Integra el manual de marca con los detalles del producto para construir el prompt final." data-node-title="Construir Prompt" style="left: 47.000%; top: 43.667%; width: 4.000%; height: 7.111%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Uses Gemini to convert the conceptual prompt into detailed image descriptions." data-node-desc-es="Usa Gemini para convertir el prompt conceptual en descripciones detalladas de imagen." data-node-title="Generar Prompts de Imagen" style="left: 58.375%; top: 43.556%; width: 4.000%; height: 7.222%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="AI Agent that extracts and cleans resulting prompts from the structured response." data-node-desc-es="Agente de IA que extrae y limpia los prompts resultantes de la respuesta estructurada." data-node-title="Extraer Prompts" style="left: 68.250%; top: 43.667%; width: 9.750%; height: 7.111%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Splits the list of image prompts for parallel image generation." data-node-desc-es="Divide la lista de prompts de imagen para su creación en paralelo." data-node-title="Dividir Prompts" style="left: 86.000%; top: 43.667%; width: 4.062%; height: 7.111%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Uploads product base images to Google Drive." data-node-desc-es="Sube las imágenes base del producto a Google Drive." data-node-title="Subir Anuncio Origen" style="left: 86.000%; top: 24.667%; width: 4.062%; height: 7.222%;"></div>
+<!-- Overlays Row 2 -->
+<div class="nodo-n8n-overlay" data-node-desc-en="AI Agent evaluating quality and aesthetic matching of the generated prompts." data-node-desc-es="Agente de IA que evalúa la calidad y concordancia estética de los prompts generados." data-node-title="Analizador de Prompts" style="left: 71.125%; top: 60.000%; width: 10.438%; height: 5.889%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Loop that sequentially processes each advertising prompt variation." data-node-desc-es="Bucle (loop) que procesa secuencialmente cada variación de prompt publicitario." data-node-title="Iterar Prompts" style="left: 24.250%; top: 70.111%; width: 4.062%; height: 7.111%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Calls Stable Diffusion API to generate the commercial ad image variation." data-node-desc-es="Llama a la API de Stable Diffusion para generar la variación del anuncio comercial." data-node-title="Generar Imagen" style="left: 36.312%; top: 71.333%; width: 4.062%; height: 7.111%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Saves the resulting Base64 string of the AI generated image." data-node-desc-es="Guarda la cadena Base64 resultante de la imagen generada por IA." data-node-title="Establecer Resultado de Imagen" style="left: 47.000%; top: 71.333%; width: 4.000%; height: 7.111%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Checks that the image file was generated without errors." data-node-desc-es="Comprueba que el archivo de imagen se generó sin errores." data-node-title="Verificar Existencia" style="left: 56.188%; top: 70.111%; width: 4.062%; height: 7.111%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Converts Base64 string into a downloadable binary image file." data-node-desc-es="Convierte la cadena Base64 a archivo binario descargable de imagen." data-node-title="Obtener Imagen" style="left: 73.938%; top: 68.778%; width: 4.062%; height: 7.222%;"></div>
+<div class="nodo-n8n-overlay" data-node-desc-en="Uploads the final high-quality ad image to Google Drive." data-node-desc-es="Sube el anuncio publicitario finalizado en alta calidad a Google Drive." data-node-title="Subir Anuncio Resultado" style="left: 86.000%; top: 71.333%; width: 4.062%; height: 7.111%;"></div>
+<!-- Resource Circle -->
+<div class="nodo-n8n-overlay nodo-n8n-overlay-circle" data-node-desc-en="Language model used for generating and refining image prompts." data-node-desc-es="Modelo de lenguaje utilizado para la generación y refinamiento de prompts de imagen." data-node-title="Gemini Pro Model" style="left: 44.875%; top: 7.111%; width: 3.312%; height: 5.889%;"></div>
+</div>
+</div>
+<!-- Info Text Slide 4 -->
+<div class="md:pl-12">
+<h3 class="font-headline text-2xl md:text-3xl font-black text-black uppercase tracking-tight mb-4">
+<span class="lang-es">Sistema Automatizado de Content Marketing con IA</span>
+<span class="lang-en hidden">AI-Powered Content Marketing Automation System</span>
+</h3>
+<p class="font-body text-black/60 text-sm md:text-base leading-relaxed uppercase tracking-wider max-w-4xl">
+<span class="lang-es">Solución de automatización avanzada en n8n e Inteligencia Artificial diseñada para escalar la producción creativa sin perder la identidad de marca. El sistema integra dos flujos clave: por un lado, automatiza el web scraping y mapeo web para consolidar las pautas de branding; por el otro, procesa esas pautas de forma inteligente para generar e iterar variaciones de anuncios visuales a gran escala. Una infraestructura ágil que reduce drásticamente los tiempos de diseño, optimiza los costos operativos y garantiza consistencia estética en cada campaña.</span>
+<span class="lang-en hidden">Advanced automation solution in n8n and Artificial Intelligence designed to scale creative production without losing brand identity. The system integrates two key flows: on one hand, it automates web scraping and mapping to consolidate branding guidelines; on the other, it intelligently processes those guidelines to generate and iterate visual ad variations at scale. An agile infrastructure that drastically reduces design times, optimizes operational costs, and guarantees aesthetic consistency in every campaign.</span>
+</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Avatares Carousel -->
+<section class="py-32 px-0 md:px-8 bg-white overflow-hidden relative border-y border-black/5" id="avatares">
+<div class="container mx-auto px-8 mb-16 md:pl-24">
+<h2 class="font-headline text-5xl md:text-7xl font-black text-black tracking-tighter uppercase mb-2">
+<span class="lang-es">Avatares</span>
+<span class="lang-en hidden">Avatars</span>
+</h2>
+<div class="font-label text-xs tracking-[0.3em] text-black/40 uppercase font-bold flex justify-between items-center">
+<div>
+<span class="lang-es">01 / Entidades Digitales</span>
+<span class="lang-en hidden">01 / Digital Entities</span>
+</div>
+<!-- Navigation Controls -->
+<div class="flex gap-4 pr-4">
+<button class="w-10 h-10 border border-black/10 hover:border-black flex items-center justify-center transition-colors" id="avatars-prev">
+<span class="material-symbols-outlined text-lg">arrow_back</span>
+</button>
+<button class="w-10 h-10 border border-black/10 hover:border-black flex items-center justify-center transition-colors" id="avatars-next">
+<span class="material-symbols-outlined text-lg">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+        <div class="flex overflow-x-auto gap-8 px-8 md:pl-32 pb-16 pt-8 no-scrollbar snap-x snap-mandatory cursor-grab active:cursor-grabbing select-none" id="avatars-carousel-container">
+            <!-- Item 1: YPF Full -->
+            <div class="w-[80vw] md:w-[420px] flex-shrink-0 snap-center group">
+                <div class="h-[95vw] md:h-[525px] w-full bg-surface-container-low relative overflow-hidden border border-black/5">
+                    <img loading="lazy" alt="Avatar YPF Full" class="w-full h-full object-cover object-top grayscale group-hover:grayscale-0 transition duration-700 ease-out scale-100 group-hover:scale-110" draggable="false" src="avatares/avatar1/avatarypfblack.webp"/>
+                </div>
+                <div class="mt-6 flex justify-between items-start">
+                    <div>
+                        <h3 class="font-headline text-xl font-black text-black uppercase tracking-tight">
+                            <span class="lang-es">Avatar YPF Full (Evento)</span>
+                            <span class="lang-en hidden">YPF Full Avatar (Event)</span>
+                        </h3>
+                        <p class="font-body text-sm text-black/60 mt-2">
+                            <span class="lang-es">Desarrollado para YPF Full con integración de base de conocimientos en tiempo real.</span>
+                            <span class="lang-en hidden">Developed for YPF Full with real-time knowledge base integration.</span>
+                        </p>
+                    </div>
+                    <button class="text-black/20 hover:text-black transition-colors" onclick="openModal('Avatar YPF Full (Evento)', 'YPF Full Avatar (Event)', 'Alcance: Desarrollado para YPF Full con integración de base de conocimientos en tiempo real.\\n\\nCaracterísticas: Lip-sync avanzado, carga dinámica de materiales y respuestas interactivas en vivo durante el evento.', 'Scope: Developed for YPF Full with real-time knowledge base integration.\\n\\nFeatures: Advanced lip-sync, dynamic material loading, and live interactive responses during the event.', 'avatares/avatar1/avatarypfblack.webp')">
+                        <span class="material-symbols-outlined">add_circle</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Item 2: Parque de la Innovación -->
+            <div class="w-[80vw] md:w-[420px] flex-shrink-0 snap-center group">
+                <div class="h-[95vw] md:h-[525px] w-full bg-surface-container-low relative overflow-hidden border border-black/5">
+                    <img loading="lazy" alt="Avatar PI" class="w-full h-full object-cover object-top grayscale group-hover:grayscale-0 transition duration-700 ease-out scale-100 group-hover:scale-110" draggable="false" src="avatares/avatar2/avatarpi.webp"/>
+                </div>
+                <div class="mt-6 flex justify-between items-start">
+                    <div>
+                        <h3 class="font-headline text-xl font-black text-black uppercase tracking-tight">
+                            <span class="lang-es">Avatar PI (Parque de la Innovación BA)</span>
+                            <span class="lang-en hidden">PI Avatar (BA Innovation Park)</span>
+                        </h3>
+                        <p class="font-body text-sm text-black/60 mt-2">
+                            <span class="lang-es">Asistente inteligente para el ecosistema tecnológico de Buenos Aires.</span>
+                            <span class="lang-en hidden">Intelligent assistant for the technology ecosystem of Buenos Aires.</span>
+                        </p>
+                    </div>
+                    <button class="text-black/20 hover:text-black transition-colors" onclick="openModal('Avatar PI (Parque de la Innovación BA)', 'PI Avatar (BA Innovation Park)', 'Alcance: Asistente inteligente para el ecosistema tecnológico de Buenos Aires.\\n\\nCaracterísticas: Soporte multi-idioma nativo y gestión autónoma de agenda integrada.', 'Scope: Intelligent assistant for the technology ecosystem of Buenos Aires.\\n\\nFeatures: Native multi-language support and integrated autonomous schedule management.', 'avatares/avatar2/avatarpi.webp')">
+                        <span class="material-symbols-outlined">add_circle</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Item 3: Customer Touch -->
+            <div class="w-[80vw] md:w-[420px] flex-shrink-0 snap-center group">
+                <div class="h-[95vw] md:h-[525px] w-full bg-surface-container-low relative overflow-hidden border border-black/5">
+                    <img loading="lazy" alt="Avatar CT" class="w-full h-full object-cover object-top grayscale group-hover:grayscale-0 transition duration-700 ease-out scale-100 group-hover:scale-110" draggable="false" src="avatares/avatar3/avatarct.webp"/>
+                </div>
+                <div class="mt-6 flex justify-between items-start">
+                    <div>
+                        <h3 class="font-headline text-xl font-black text-black uppercase tracking-tight">
+                            <span class="lang-es">Avatar CT (Customer Touch)</span>
+                            <span class="lang-en hidden">CT Avatar (Customer Touch)</span>
+                        </h3>
+                        <p class="font-body text-sm text-black/60 mt-2">
+                            <span class="lang-es">Desarrollo internacional (Costa Rica) enfocado en conversión y engagement.</span>
+                            <span class="lang-en hidden">International development (Costa Rica) focused on conversion and engagement.</span>
+                        </p>
+                    </div>
+                    <button class="text-black/20 hover:text-black transition-colors" onclick="openModal('Avatar CT (Customer Touch)', 'CT Avatar (Customer Touch)', 'Alcance: Desarrollo internacional (Costa Rica) enfocado en conversión y engagement.\\n\\nCaracterísticas: Captura de datos (data intake), despliegue de paneles dinámicos, trivias interactivas y triggers para videollamadas en directo.', 'Scope: International development (Costa Rica) focused on conversion and engagement.\\n\\nFeatures: Data intake, dynamic panel deployment, interactive trivia, and triggers for live video calls.', 'avatares/avatar3/avatarct.webp')">
+                        <span class="material-symbols-outlined">add_circle</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Item 4: Permaquim -->
+            <div class="w-[80vw] md:w-[420px] flex-shrink-0 snap-center group">
+                <div class="h-[95vw] md:h-[525px] w-full bg-surface-container-low relative overflow-hidden border border-black/5">
+                    <img loading="lazy" alt="Avatar Permaquim" class="w-full h-full object-cover object-top grayscale group-hover:grayscale-0 transition duration-700 ease-out scale-100 group-hover:scale-110" draggable="false" src="avatares/avatar4/avatarpermaquim.webp"/>
+                </div>
+                <div class="mt-6 flex justify-between items-start">
+                    <div>
+                        <h3 class="font-headline text-xl font-black text-black uppercase tracking-tight">
+                            <span class="lang-es">Avatar Permaquim</span>
+                            <span class="lang-en hidden">Permaquim Avatar</span>
+                        </h3>
+                        <p class="font-body text-sm text-black/60 mt-2">
+                            <span class="lang-es">Solución corporativa orientada a la domótica y gestión operativa.</span>
+                            <span class="lang-en hidden">Corporate solution oriented to home automation and operational management.</span>
+                        </p>
+                    </div>
+                    <button class="text-black/20 hover:text-black transition-colors" onclick="openModal('Avatar Permaquim', 'Permaquim Avatar', 'Alcance: Solución corporativa orientada a la domótica y gestión operativa.\\n\\nCaracterísticas: Capacidad de gestionar elementos del entorno, automatizar eventos y ejecutar acciones físicas como la apertura de accesos.', 'Scope: Corporate solution oriented to home automation and operational management.\\n\\nFeatures: Ability to manage environment elements, automate events, and execute physical actions such as opening access points.', 'avatares/avatar4/avatarpermaquim.webp')">
+                        <span class="material-symbols-outlined">add_circle</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Item 5: Fundación Real Madrid -->
+            <div class="w-[80vw] md:w-[420px] flex-shrink-0 snap-center group">
+                <div class="h-[95vw] md:h-[525px] w-full bg-surface-container-low relative overflow-hidden border border-black/5">
+                    <img loading="lazy" alt="Avatar Real Madrid" class="w-full h-full object-cover object-top grayscale group-hover:grayscale-0 transition duration-700 ease-out scale-100 group-hover:scale-110" draggable="false" src="avatares/avatar5/fundacionrealmadridavatar.webp"/>
+                </div>
+                <div class="mt-6 flex justify-between items-start">
+                    <div>
+                        <h3 class="font-headline text-xl font-black text-black uppercase tracking-tight">
+                            <span class="lang-es">Avatar Fundación Real Madrid</span>
+                            <span class="lang-en hidden">Real Madrid Foundation Avatar</span>
+                        </h3>
+                        <p class="font-body text-sm text-black/60 mt-2">
+                            <span class="lang-es">Guía institucional y de eventos para la fundación.</span>
+                            <span class="lang-en hidden">Institutional and event guide for the foundation.</span>
+                        </p>
+                    </div>
+                    <button class="text-black/20 hover:text-black transition-colors" onclick="openModal('Avatar Fundación Real Madrid', 'Real Madrid Foundation Avatar', 'Alcance: Guía institucional y de eventos para la fundación.\\n\\nCaracterísticas: Base de conocimientos especializada en la historia de la organización e información logística del evento en tiempo real.', 'Scope: Institutional and event guide for the foundation.\\n\\nFeatures: Specialized knowledge base on the organization history and real-time event logistical information.', 'avatares/avatar5/fundacionrealmadridavatar.webp')">
+                        <span class="material-symbols-outlined">add_circle</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Item 6: Ombú -->
+            <div class="w-[80vw] md:w-[420px] flex-shrink-0 snap-center group">
+                <div class="h-[95vw] md:h-[525px] w-full bg-surface-container-low relative overflow-hidden border border-black/5">
+                    <img loading="lazy" alt="Avatar Ombú" class="w-full h-full object-cover object-top grayscale group-hover:grayscale-0 transition duration-700 ease-out scale-100 group-hover:scale-110" draggable="false" src="avatares/avatar6/WhatsApp%20Image%202026-05-28%20at%2009.12.15.jpeg"/>
+                </div>
+                <div class="mt-6 flex justify-between items-start">
+                    <div>
+                        <h3 class="font-headline text-xl font-black text-black uppercase tracking-tight">
+                            <span class="lang-es">Avatar Ombú</span>
+                            <span class="lang-en hidden">Ombú Avatar</span>
+                        </h3>
+                        <p class="font-body text-sm text-black/60 mt-2">
+                            <span class="lang-es">Embajador de marca para Ombú Constructora.</span>
+                            <span class="lang-en hidden">Brand ambassador for Ombú Constructora.</span>
+                        </p>
+                    </div>
+                    <button class="text-black/20 hover:text-black transition-colors" onclick="openModal('Avatar Ombú', 'Ombú Avatar', 'Alcance: Embajador de marca para Ombú Constructora.\\n\\nCaracterísticas: Presentaciones corporativas automatizadas y dominio experto de catálogo técnico y materiales de construcción.', 'Scope: Brand ambassador for Ombú Constructora.\\n\\nFeatures: Automated corporate presentations and expert mastery of technical catalogs and construction materials.', 'avatares/avatar6/WhatsApp%20Image%202026-05-28%20at%2009.12.15.jpeg')">
+                        <span class="material-symbols-outlined">add_circle</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="min-w-[20vw] md:min-w-[100px] flex-shrink-0 snap-center"></div>
+        </div>
+</section>
+<!-- Activations and Experiences Carousel -->
+<section class="py-32 bg-[#f9f9f9] border-y border-black/5" id="experiencias">
+<div class="container mx-auto px-8 mb-16 md:pl-24">
+<h2 class="font-headline text-5xl md:text-7xl font-black text-black tracking-tighter uppercase mb-2">
+<span class="lang-es">Activaciones y Experiencias</span>
+<span class="lang-en hidden">Activations and Experiences</span>
+</h2>
+<div class="font-label text-xs tracking-[0.3em] text-black/40 uppercase font-bold flex justify-between items-center">
+<div>
+<span class="lang-es">04 / Sistemas Inmersivos</span>
+<span class="lang-en hidden">04 / Immersive Systems</span>
+</div>
+<!-- Navigation Controls -->
+<div class="flex gap-4 pr-4">
+<button class="w-10 h-10 border border-black/10 hover:border-black flex items-center justify-center transition-colors" id="experiences-prev">
+<span class="material-symbols-outlined text-lg">arrow_back</span>
+</button>
+<button class="w-10 h-10 border border-black/10 hover:border-black flex items-center justify-center transition-colors" id="experiences-next">
+<span class="material-symbols-outlined text-lg">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<div class="flex overflow-x-auto gap-8 px-8 md:pl-32 pb-16 pt-8 no-scrollbar snap-x snap-mandatory cursor-grab active:cursor-grabbing select-none" id="experiences-carousel-container">
+<!-- Item 1: YPF Full Black -->
+<div class="w-[80vw] md:w-[420px] flex-shrink-0 snap-center group">
+<div class="h-[142vw] md:h-[746px] w-full bg-surface-container-low relative overflow-hidden border border-black/5">
+<img loading="lazy" alt="YPF Full Black" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition duration-700 ease-out scale-100 group-hover:scale-110" draggable="false" src="materialporfolio/YPFfullblack/IMG_20260508_164512.jpg"/>
+</div>
+<div class="mt-6 flex flex-col justify-between h-auto">
+<div>
+<span class="bg-black/5 text-black/60 text-[9px] font-bold px-2.5 py-1 tracking-widest uppercase inline-block mb-3">Apertura Oficial</span>
+<h3 class="font-headline text-xl font-black text-black uppercase tracking-tight">
+<span class="lang-es">Inauguración YPF Full Black Nordelta</span>
+<span class="lang-en hidden">YPF Full Black Nordelta Opening</span>
+</h3>
+<p class="font-body text-xs text-black/60 mt-2 line-clamp-2">
+<span class="lang-es">Avatar interactivo con lip-sync en tiempo real testeado en vivo por directivos.</span>
+<span class="lang-en hidden">Interactive avatar with real-time lip-sync live-tested by executives.</span>
+</p>
+</div>
+<button onclick="openExperienceModal(0)" class="text-black/45 hover:text-black font-label text-[10px] font-bold uppercase tracking-[0.2em] flex items-center gap-1.5 mt-4 transition-all duration-300 self-start">
+<span class="lang-es">Ver Fotos</span>
+<span class="lang-en hidden">View Gallery</span>
+<span class="material-symbols-outlined text-sm font-light">arrow_forward</span>
+</button>
+</div>
+</div>
+
+<!-- Item 2: Bacar -->
+<div class="w-[80vw] md:w-[420px] flex-shrink-0 snap-center group">
+<div class="h-[142vw] md:h-[746px] w-full bg-surface-container-low relative overflow-hidden border border-black/5">
+<img loading="lazy" alt="Bacar" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition duration-700 ease-out scale-100 group-hover:scale-110" draggable="false" src="materialporfolio/Bacar/BACAR-13.jpeg"/>
+</div>
+<div class="mt-6 flex flex-col justify-between h-auto">
+<div>
+<span class="bg-black/5 text-black/60 text-[9px] font-bold px-2.5 py-1 tracking-widest uppercase inline-block mb-3">Seguridad e IA</span>
+<h3 class="font-headline text-xl font-black text-black uppercase tracking-tight">
+<span class="lang-es">Inauguración Oficinas Bacar</span>
+<span class="lang-en hidden">Bacar Offices Inauguration</span>
+</h3>
+<p class="font-body text-xs text-black/60 mt-2 line-clamp-2">
+<span class="lang-es">Avatar anfitrión con enfoque en seguridad y monitoreo inteligente.</span>
+<span class="lang-en hidden">Host avatar focusing on security and monitoring.</span>
+</p>
+</div>
+<button onclick="openExperienceModal(1)" class="text-black/45 hover:text-black font-label text-[10px] font-bold uppercase tracking-[0.2em] flex items-center gap-1.5 mt-4 transition-all duration-300 self-start">
+<span class="lang-es">Ver Fotos</span>
+<span class="lang-en hidden">View Gallery</span>
+<span class="material-symbols-outlined text-sm font-light">arrow_forward</span>
+</button>
+</div>
+</div>
+
+<!-- Item 3: ExpoYpf -->
+<div class="w-[80vw] md:w-[420px] flex-shrink-0 snap-center group">
+<div class="h-[142vw] md:h-[746px] w-full bg-surface-container-low relative overflow-hidden border border-black/5">
+<img loading="lazy" alt="ExpoRed YPF" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition duration-700 ease-out scale-100 group-hover:scale-110" draggable="false" src="materialporfolio/ExpoYpf/IMG_20250731_112327.jpg"/>
+</div>
+<div class="mt-6 flex flex-col justify-between h-auto">
+<div>
+<span class="bg-black/5 text-black/60 text-[9px] font-bold px-2.5 py-1 tracking-widest uppercase inline-block mb-3">NLP y Lip-sync</span>
+<h3 class="font-headline text-xl font-black text-black uppercase tracking-tight">
+<span class="lang-es">ExpoRed YPF Stand Permaquim</span>
+<span class="lang-en hidden">ExpoRed YPF Permaquim Stand</span>
+</h3>
+<p class="font-body text-xs text-black/60 mt-2 line-clamp-2">
+<span class="lang-es">Avatar corporativo con procesamiento de lenguaje natural interactivo en vivo.</span>
+<span class="lang-en hidden">Corporate avatar with live interactive natural language processing.</span>
+</p>
+</div>
+<button onclick="openExperienceModal(2)" class="text-black/45 hover:text-black font-label text-[10px] font-bold uppercase tracking-[0.2em] flex items-center gap-1.5 mt-4 transition-all duration-300 self-start">
+<span class="lang-es">Ver Fotos</span>
+<span class="lang-en hidden">View Gallery</span>
+<span class="material-symbols-outlined text-sm font-light">arrow_forward</span>
+</button>
+</div>
+</div>
+
+<!-- Item 4: Green Armor -->
+<div class="w-[80vw] md:w-[420px] flex-shrink-0 snap-center group">
+<div class="h-[142vw] md:h-[746px] w-full bg-surface-container-low relative overflow-hidden border border-black/5">
+<img loading="lazy" alt="Green Armor" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition duration-700 ease-out scale-100 group-hover:scale-110" draggable="false" src="materialporfolio/green armor/CARRUSEL GREEN ARMOR.png"/>
+</div>
+<div class="mt-6 flex flex-col justify-between h-auto">
+<div>
+<span class="bg-black/5 text-black/60 text-[9px] font-bold px-2.5 py-1 tracking-widest uppercase inline-block mb-3">Acreditación QR</span>
+<h3 class="font-headline text-xl font-black text-black uppercase tracking-tight">
+<span class="lang-es">Evento Corporativo Green Armor</span>
+<span class="lang-en hidden">Green Armor Corporate Event</span>
+</h3>
+<p class="font-body text-xs text-black/60 mt-2 line-clamp-2">
+<span class="lang-es">Sistema dual de recepcionistas virtuales con IA integradas a QR.</span>
+<span class="lang-en hidden">Dual virtual receptionist AI system integrated with QR.</span>
+</p>
+</div>
+<button onclick="openExperienceModal(3)" class="text-black/45 hover:text-black font-label text-[10px] font-bold uppercase tracking-[0.2em] flex items-center gap-1.5 mt-4 transition-all duration-300 self-start">
+<span class="lang-es">Ver Fotos</span>
+<span class="lang-en hidden">View Gallery</span>
+<span class="material-symbols-outlined text-sm font-light">arrow_forward</span>
+</button>
+</div>
+</div>
+
+<!-- Item 5: Janos Darwin -->
+<div class="w-[80vw] md:w-[420px] flex-shrink-0 snap-center group">
+<div class="h-[142vw] md:h-[746px] w-full bg-surface-container-low relative overflow-hidden border border-black/5">
+<img loading="lazy" alt="Janos Darwin" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition duration-700 ease-out scale-100 group-hover:scale-110" draggable="false" src="materialporfolio/Janos darwin/IMG_20260114_184348.jpg"/>
+</div>
+<div class="mt-6 flex flex-col justify-between h-auto">
+<div>
+<span class="bg-black/5 text-black/60 text-[9px] font-bold px-2.5 py-1 tracking-widest uppercase inline-block mb-3">Eventos Sociales</span>
+<h3 class="font-headline text-xl font-black text-black uppercase tracking-tight">
+<span class="lang-es">Evento Social Janos Darwin</span>
+<span class="lang-en hidden">Janos Darwin Social Event</span>
+</h3>
+<p class="font-body text-xs text-black/60 mt-2 line-clamp-2">
+<span class="lang-es">Asistente inteligente y avatar interactivo para recepción de invitados.</span>
+<span class="lang-en hidden">Intelligent assistant and interactive avatar for welcoming guests.</span>
+</p>
+</div>
+<button onclick="openExperienceModal(4)" class="text-black/45 hover:text-black font-label text-[10px] font-bold uppercase tracking-[0.2em] flex items-center gap-1.5 mt-4 transition-all duration-300 self-start">
+<span class="lang-es">Ver Fotos</span>
+<span class="lang-en hidden">View Gallery</span>
+<span class="material-symbols-outlined text-sm font-light">arrow_forward</span>
+</button>
+</div>
+</div>
+
+<!-- Item 6: Medtronic -->
+<div class="w-[80vw] md:w-[420px] flex-shrink-0 snap-center group">
+<div class="h-[142vw] md:h-[746px] w-full bg-surface-container-low relative overflow-hidden border border-black/5">
+<img loading="lazy" alt="Medtronic" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition duration-700 ease-out scale-100 group-hover:scale-110" draggable="false" src="materialporfolio/Medtronic/videoframe_1180.png"/>
+</div>
+<div class="mt-6 flex flex-col justify-between h-auto">
+<div>
+<span class="bg-black/5 text-black/60 text-[9px] font-bold px-2.5 py-1 tracking-widest uppercase inline-block mb-3">IA Generativa</span>
+<h3 class="font-headline text-xl font-black text-black uppercase tracking-tight">
+<span class="lang-es">Fiesta Fin de Año Medtronic</span>
+<span class="lang-en hidden">Medtronic Year-End Party</span>
+</h3>
+<p class="font-body text-xs text-black/60 mt-2 line-clamp-2">
+<span class="lang-es">Creación automatizada de avatares personalizados a partir de fotografías.</span>
+<span class="lang-en hidden">Automated creation of personalized avatars from photographs.</span>
+</p>
+</div>
+<button onclick="openExperienceModal(5)" class="text-black/45 hover:text-black font-label text-[10px] font-bold uppercase tracking-[0.2em] flex items-center gap-1.5 mt-4 transition-all duration-300 self-start">
+<span class="lang-es">Ver Fotos</span>
+<span class="lang-en hidden">View Gallery</span>
+<span class="material-symbols-outlined text-sm font-light">arrow_forward</span>
+</button>
+</div>
+</div>
+
+<!-- Item 7: PI -->
+<div class="w-[80vw] md:w-[420px] flex-shrink-0 snap-center group">
+<div class="h-[142vw] md:h-[746px] w-full bg-surface-container-low relative overflow-hidden border border-black/5">
+<img loading="lazy" alt="Parque de la Innovación" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition duration-700 ease-out scale-100 group-hover:scale-110" draggable="false" src="materialporfolio/PI/IMG_6863.jpeg"/>
+</div>
+<div class="mt-6 flex flex-col justify-between h-auto">
+<div>
+<span class="bg-black/5 text-black/60 text-[9px] font-bold px-2.5 py-1 tracking-widest uppercase inline-block mb-3">Multi-idioma</span>
+<h3 class="font-headline text-xl font-black text-black uppercase tracking-tight">
+<span class="lang-es">Feria IASP Parque Innovación</span>
+<span class="lang-en hidden">IASP Fair Innovation Park</span>
+</h3>
+<p class="font-body text-xs text-black/60 mt-2 line-clamp-2">
+<span class="lang-es">Avatar inteligente "PIA" presentado en tótem interactivo ante autoridades.</span>
+<span class="lang-en hidden">Intelligent avatar "PIA" presented on interactive totem to authorities.</span>
+</p>
+</div>
+<button onclick="openExperienceModal(6)" class="text-black/45 hover:text-black font-label text-[10px] font-bold uppercase tracking-[0.2em] flex items-center gap-1.5 mt-4 transition-all duration-300 self-start">
+<span class="lang-es">Ver Fotos</span>
+<span class="lang-en hidden">View Gallery</span>
+<span class="material-symbols-outlined text-sm font-light">arrow_forward</span>
+</button>
+</div>
+</div>
+
+<!-- Item 8: Real Madrid -->
+<div class="w-[80vw] md:w-[420px] flex-shrink-0 snap-center group">
+<div class="h-[142vw] md:h-[746px] w-full bg-surface-container-low relative overflow-hidden border border-black/5">
+<img loading="lazy" alt="Real Madrid" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition duration-700 ease-out scale-100 group-hover:scale-110" draggable="false" src="materialporfolio/Real Madrid/01_frame.jpg"/>
+</div>
+<div class="mt-6 flex flex-col justify-between h-auto">
+<div>
+<span class="bg-black/5 text-black/60 text-[9px] font-bold px-2.5 py-1 tracking-widest uppercase inline-block mb-3">Deporte y Eventos</span>
+<h3 class="font-headline text-xl font-black text-black uppercase tracking-tight">
+<span class="lang-es">Fundación Real Madrid</span>
+<span class="lang-en hidden">Real Madrid Foundation</span>
+</h3>
+<p class="font-body text-xs text-black/60 mt-2 line-clamp-2">
+<span class="lang-es">Avatar interactivo de bienvenida y soporte con base de datos deportiva.</span>
+<span class="lang-en hidden">Interactive welcoming and support avatar with sports database.</span>
+</p>
+</div>
+<button onclick="openExperienceModal(7)" class="text-black/45 hover:text-black font-label text-[10px] font-bold uppercase tracking-[0.2em] flex items-center gap-1.5 mt-4 transition-all duration-300 self-start">
+<span class="lang-es">Ver Fotos</span>
+<span class="lang-en hidden">View Gallery</span>
+<span class="material-symbols-outlined text-sm font-light">arrow_forward</span>
+</button>
+</div>
+</div>
+
+<!-- Item 9: Sheraton -->
+<div class="w-[80vw] md:w-[420px] flex-shrink-0 snap-center group">
+<div class="h-[142vw] md:h-[746px] w-full bg-surface-container-low relative overflow-hidden border border-black/5">
+<img loading="lazy" alt="Sheraton" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition duration-700 ease-out scale-100 group-hover:scale-110" draggable="false" src="materialporfolio/sheraton/edit01.jpg"/>
+</div>
+<div class="mt-6 flex flex-col justify-between h-auto">
+<div>
+<span class="bg-black/5 text-black/60 text-[9px] font-bold px-2.5 py-1 tracking-widest uppercase inline-block mb-3">Ciberseguridad</span>
+<h3 class="font-headline text-xl font-black text-black uppercase tracking-tight">
+<span class="lang-es">Cumbre Ciberseguridad Sheraton</span>
+<span class="lang-en hidden">Cybersecurity Summit Sheraton</span>
+</h3>
+<p class="font-body text-xs text-black/60 mt-2 line-clamp-2">
+<span class="lang-es">Avatar experto integrado con base de conocimientos de ciberseguridad corporativa.</span>
+<span class="lang-en hidden">Expert avatar integrated with corporate cybersecurity knowledge base.</span>
+</p>
+</div>
+<button onclick="openExperienceModal(8)" class="text-black/45 hover:text-black font-label text-[10px] font-bold uppercase tracking-[0.2em] flex items-center gap-1.5 mt-4 transition-all duration-300 self-start">
+<span class="lang-es">Ver Fotos</span>
+<span class="lang-en hidden">View Gallery</span>
+<span class="material-symbols-outlined text-sm font-light">arrow_forward</span>
+</button>
+</div>
+</div>
+
+<div class="min-w-[5vw] md:min-w-[10vw] flex-shrink-0 snap-center"></div>
+</div>
+</section>
+<!-- About Me Section -->
+<section class="py-32 bg-white px-8 md:px-24 border-t border-black/5" id="sobre-mi">
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-16 items-center">
+<div class="md:col-span-5 relative group">
+<div class="absolute inset-0 bg-[#eaf6ff] translate-x-4 translate-y-4 -z-10 transition-transform group-hover:translate-x-6 group-hover:translate-y-6 duration-500">
+</div>
+<img loading="lazy" alt="Profile" class="w-full aspect-[3/4] object-cover grayscale" src="sobremi/imagenprotada.jpeg"/>
+</div>
+<div class="md:col-span-7 md:pl-16">
+<div class="font-label text-xs tracking-[0.4em] text-black/40 uppercase font-bold mb-8">
+<span class="lang-es">05 / Identidad</span>
+<span class="lang-en hidden">05 / Identity</span>
+</div>
+<h2 class="font-headline text-4xl md:text-6xl font-black text-black tracking-tighter uppercase mb-8 leading-tight">
+<span class="lang-es">Especialista en IA y<br/>Analista de Sistemas</span>
+<span class="lang-en hidden">AI Specialist &amp;<br/>Systems Analyst</span>
+</h2>
+<div class="space-y-6 font-body text-black/60 text-lg font-light leading-relaxed">
+<p>
+<span class="lang-es">Como Especialista en IA Aplicada y Analista Funcional, actúo como el nexo estratégico entre las necesidades de negocio y la ejecución técnica, transformando requerimientos complejos en soluciones de software de alto impacto.</span>
+<span class="lang-en hidden">As an Applied AI Specialist and Functional Analyst, I act as the strategic link between business needs and technical execution, transforming complex requirements into high-impact software solutions.</span>
+</p>
+<p>
+<span class="lang-es">Mi enfoque integra metodologías de ingeniería de requisitos y arquitectura de sistemas con el despliegue avanzado de agentes inteligentes, orquestación de flujos de automatización y modelos generativos de vanguardia. Gracias a esta combinación de visión analítica y capacidad técnica, diseño e implemento arquitecturas digitales que no solo optimizan procesos, sino que también definen nuevas fronteras en la creación de experiencias conversacionales y audiovisuales.</span>
+<span class="lang-en hidden">My approach integrates requirements engineering methodologies and systems architecture with the advanced deployment of intelligent agents, automation workflow orchestration, and cutting-edge generative models. Thanks to this combination of analytical vision and technical capability, I design and implement digital architectures that not only optimize processes, but also define new frontiers in the creation of conversational and audiovisual experiences.</span>
+</p>
+</div>
+<div class="mt-12 flex gap-12">
+<div class="flex flex-col">
+<span class="font-headline text-4xl font-black text-black">5+</span>
+<span class="font-label text-[10px] tracking-[0.2em] text-black/40 uppercase mt-2 font-bold">
+<span class="lang-es">Años Exp.</span>
+<span class="lang-en hidden">Years Exp.</span>
+</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Herramientas Section -->
+<section class="py-32 bg-white border-t border-black/5 overflow-hidden" id="herramientas">
+<div class="container mx-auto px-8 mb-16 md:pl-24">
+<h2 class="font-headline text-5xl md:text-7xl font-black text-black tracking-tighter uppercase mb-2">Stack
+            </h2>
+<div class="font-label text-xs tracking-[0.3em] text-black/40 uppercase font-bold">
+<span class="lang-es">06 / Arquitectura</span>
+<span class="lang-en hidden">06 / Architecture</span>
+</div>
+</div>
+<div class="w-full relative border-y border-black/5 bg-[#f9f9f9] overflow-hidden group">
+  <!-- Left and Right Gradient Overlays for Seamless Fade Edge Effect -->
+  <div class="absolute left-0 top-0 bottom-0 w-16 md:w-32 bg-gradient-to-r from-[#f9f9f9] via-[#f9f9f9]/80 to-transparent z-10 pointer-events-none"></div>
+  <div class="absolute right-0 top-0 bottom-0 w-16 md:w-32 bg-gradient-to-l from-[#f9f9f9] via-[#f9f9f9]/80 to-transparent z-10 pointer-events-none"></div>
+  
+  <div class="flex py-12 animate-marquee whitespace-nowrap min-w-max">
+    <!-- Set 1 -->
+    <div class="flex items-center gap-16 md:gap-32 px-8 flex-shrink-0">
+      <span class="font-headline text-3xl md:text-5xl font-black text-black/20 tracking-tighter uppercase">n8n</span>
+      <span class="font-headline text-3xl md:text-5xl font-black text-black/20 tracking-tighter uppercase">Make</span>
+      <span class="font-headline text-3xl md:text-5xl font-black text-black/20 tracking-tighter uppercase">APIs</span>
+      <span class="font-headline text-3xl md:text-5xl font-black text-black/20 tracking-tighter uppercase">Claude</span>
+      <span class="font-headline text-3xl md:text-5xl font-black text-black/20 tracking-tighter uppercase">VEO</span>
+      <span class="font-headline text-3xl md:text-5xl font-black text-black/20 tracking-tighter uppercase">Antigravity</span>
+      <span class="font-headline text-3xl md:text-5xl font-black text-black/20 tracking-tighter uppercase">Cursor</span>
+      <span class="font-headline text-3xl md:text-5xl font-black text-black/20 tracking-tighter uppercase">HeyGen</span>
+      <span class="font-headline text-3xl md:text-5xl font-black text-black/20 tracking-tighter uppercase">ElevenLabs</span>
+      <span class="font-headline text-3xl md:text-5xl font-black text-black/20 tracking-tighter uppercase">Runway</span>
+      <span class="font-headline text-3xl md:text-5xl font-black text-black/20 tracking-tighter uppercase">Midjourney</span>
+      <span class="font-headline text-3xl md:text-5xl font-black text-black/20 tracking-tighter uppercase">Stable Diffusion</span>
+      <span class="font-headline text-3xl md:text-5xl font-black text-black/20 tracking-tighter uppercase">Kling AI</span>
+      <span class="font-headline text-3xl md:text-5xl font-black text-black/20 tracking-tighter uppercase">Model Context Protocol (MCP)</span>
+      <span class="font-headline text-3xl md:text-5xl font-black text-black/20 tracking-tighter uppercase">WordPress</span>
+      <span class="font-headline text-3xl md:text-5xl font-black text-black/20 tracking-tighter uppercase">VS Code</span>
+      <span class="font-headline text-3xl md:text-5xl font-black text-black/20 tracking-tighter uppercase">GitHub</span>
+    </div>
+    <!-- Duplicate Set for Seamless Loop -->
+    <div class="flex items-center gap-16 md:gap-32 px-8 flex-shrink-0">
+      <span class="font-headline text-3xl md:text-5xl font-black text-black/20 tracking-tighter uppercase">n8n</span>
+      <span class="font-headline text-3xl md:text-5xl font-black text-black/20 tracking-tighter uppercase">Make</span>
+      <span class="font-headline text-3xl md:text-5xl font-black text-black/20 tracking-tighter uppercase">APIs</span>
+      <span class="font-headline text-3xl md:text-5xl font-black text-black/20 tracking-tighter uppercase">Claude</span>
+      <span class="font-headline text-3xl md:text-5xl font-black text-black/20 tracking-tighter uppercase">VEO</span>
+      <span class="font-headline text-3xl md:text-5xl font-black text-black/20 tracking-tighter uppercase">Antigravity</span>
+      <span class="font-headline text-3xl md:text-5xl font-black text-black/20 tracking-tighter uppercase">Cursor</span>
+      <span class="font-headline text-3xl md:text-5xl font-black text-black/20 tracking-tighter uppercase">HeyGen</span>
+      <span class="font-headline text-3xl md:text-5xl font-black text-black/20 tracking-tighter uppercase">ElevenLabs</span>
+      <span class="font-headline text-3xl md:text-5xl font-black text-black/20 tracking-tighter uppercase">Runway</span>
+      <span class="font-headline text-3xl md:text-5xl font-black text-black/20 tracking-tighter uppercase">Midjourney</span>
+      <span class="font-headline text-3xl md:text-5xl font-black text-black/20 tracking-tighter uppercase">Stable Diffusion</span>
+      <span class="font-headline text-3xl md:text-5xl font-black text-black/20 tracking-tighter uppercase">Kling AI</span>
+      <span class="font-headline text-3xl md:text-5xl font-black text-black/20 tracking-tighter uppercase">Model Context Protocol (MCP)</span>
+      <span class="font-headline text-3xl md:text-5xl font-black text-black/20 tracking-tighter uppercase">WordPress</span>
+      <span class="font-headline text-3xl md:text-5xl font-black text-black/20 tracking-tighter uppercase">VS Code</span>
+      <span class="font-headline text-3xl md:text-5xl font-black text-black/20 tracking-tighter uppercase">GitHub</span>
+    </div>
+  </div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-32 bg-white px-8 md:px-24 border-t border-black/5" id="contacto">
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-16">
+<div class="md:col-span-4">
+<div class="font-label text-xs tracking-[0.4em] text-black/40 uppercase font-bold mb-8">
+<span class="lang-es">07 / Conexión</span>
+<span class="lang-en hidden">07 / Connection</span>
+</div>
+<h2 class="font-headline text-4xl md:text-6xl font-black text-black tracking-tighter uppercase mb-6 leading-tight">
+<span class="lang-es">Hablemos</span>
+<span class="lang-en hidden">Let's Talk</span>
+</h2>
+<p class="font-body text-black/60 text-sm uppercase tracking-widest leading-relaxed mb-8">
+<span class="lang-es">Hablemos para implementar IA y mejorar flujos de sistemas.</span>
+<span class="lang-en hidden">Let's talk to implement AI and improve system workflows.</span>
+</p>
+<div class="flex flex-col gap-4 text-xs font-bold tracking-[0.2em] uppercase text-black">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-sm">alternate_email</span>
+                        pedroaraoz1999@gmail.com
+                    </div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-sm">location_on</span>
+<span class="lang-es">Buenos Aires, Argentina</span>
+<span class="lang-en hidden">Buenos Aires, Argentina</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-sm">link</span>
+<a href="https://linkedin.com/in/pedro-araoz" target="_blank" class="hover:underline">LinkedIn</a>
+</div>
+</div>
+</div>
+<div class="md:col-span-8 md:pl-16">
+<form action="#" class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12" method="POST">
+<div class="form-group flex flex-col gap-2">
+<label class="form-label-minimal" for="name">
+<span class="lang-es">Nombre</span>
+<span class="lang-en hidden">Name</span>
+</label>
+<input class="form-input-minimal font-body text-sm uppercase tracking-widest" id="name" name="name" placeholder="Juan Pérez" required="" type="text"/>
+</div>
+<div class="form-group flex flex-col gap-2">
+<label class="form-label-minimal" for="email">
+<span class="lang-es">Correo Electrónico</span>
+<span class="lang-en hidden">Email</span>
+</label>
+<input class="form-input-minimal font-body text-sm uppercase tracking-widest" id="email" name="email" placeholder="juan@example.com" required="" type="email"/>
+</div>
+<div class="form-group flex flex-col gap-2 md:col-span-2">
+<label class="form-label-minimal" for="message">
+<span class="lang-es">Mensaje</span>
+<span class="lang-en hidden">Message</span>
+</label>
+<textarea class="form-input-minimal font-body text-sm uppercase tracking-widest min-h-[150px] resize-none" id="message" name="message" placeholder="Type your inquiry here..." required=""></textarea>
+</div>
+<div class="md:col-span-2 flex justify-start pt-8">
+<button class="bg-black text-white px-12 py-5 font-label font-bold uppercase tracking-[0.3em] text-xs hover:bg-[#333] transition-all flex items-center gap-6 group" type="submit">
+<span class="lang-es">Enviar Mensaje</span>
+<span class="lang-en hidden">Send Message</span>
+<span class="material-symbols-outlined text-sm transition-transform group-hover:translate-x-2">arrow_forward</span>
+</button>
+</div>
+</form>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-white w-full py-12 px-8 flex justify-center items-center border-t border-black/5">
+<div class="font-body font-bold text-[10px] uppercase tracking-[0.3em] text-black/20 text-center">
+            @ 2026 Pedro Araoz. todos los derechos de autor.
+</div>
+</footer>
+<!-- Project Modal -->
+<div class="fixed inset-0 z-[200] hidden" id="project-modal">
+<div class="absolute inset-0 bg-white/60 backdrop-blur-3xl" onclick="closeModal()"></div>
+<div class="absolute right-0 top-0 bottom-0 w-full md:w-[600px] bg-white shadow-2xl p-12 overflow-y-auto flex flex-col translate-x-full transition-transform duration-500 ease-out" id="modal-content">
+<button class="absolute top-8 right-8 text-black hover:rotate-90 transition-transform" onclick="closeModal()">
+<span class="material-symbols-outlined text-3xl">close</span>
+</button>
+<div class="mt-20">
+<div class="aspect-[16/9] bg-black mb-12 overflow-hidden relative group/modal-img" id="modal-img-container">
+<img loading="lazy" alt="" class="w-full h-full object-contain" id="modal-img" src=""/>
+<!-- Prev Button -->
+<button id="modal-prev-btn" class="absolute left-4 top-1/2 -translate-y-1/2 bg-black/60 hover:bg-black text-white w-10 h-10 flex items-center justify-center transition-all opacity-0 group-hover/modal-img:opacity-100 hidden" onclick="prevModalImage(event)">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<!-- Next Button -->
+<button id="modal-next-btn" class="absolute right-4 top-1/2 -translate-y-1/2 bg-black/60 hover:bg-black text-white w-10 h-10 flex items-center justify-center transition-all opacity-0 group-hover/modal-img:opacity-100 hidden" onclick="nextModalImage(event)">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+<!-- Photo Counter Indicator -->
+<div id="modal-img-counter" class="absolute bottom-4 right-4 bg-black/60 text-white px-2 py-1 text-[10px] tracking-widest font-bold hidden">
+1 / 1
+</div>
+</div>
+<h3 class="font-headline text-6xl font-black text-black uppercase tracking-tighter mb-6" id="modal-title">Project Title
+                </h3>
+<div class="neural-line w-full h-[1px] mb-8"></div>
+<p class="font-body text-black/60 text-lg leading-relaxed uppercase tracking-wider mb-12 whitespace-pre-line" id="modal-description">
+                    Project description goes here.
+                </p>
+<div class="space-y-4">
+<div class="flex justify-between border-b border-black/5 pb-4">
+<span class="font-label text-[10px] font-bold text-black/40 uppercase">
+<span class="lang-es">Entidad</span>
+<span class="lang-en hidden">Entity</span>
+</span>
+<span class="font-headline font-bold text-black text-xs uppercase" id="modal-entity">
+<span class="lang-es">Arquitectura Latente</span>
+<span class="lang-en hidden">Latent Architecture</span>
+</span>
+</div>
+<div class="flex justify-between border-b border-black/5 pb-4">
+<span class="font-label text-[10px] font-bold text-black/40 uppercase">
+<span class="lang-es">Fase</span>
+<span class="lang-en hidden">Phase</span>
+</span>
+<span class="font-headline font-bold text-black text-xs uppercase">
+<span class="lang-es">Despliegue Post-Humano</span>
+<span class="lang-en hidden">Post-Human Deployment</span>
+</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Success Message -->
+<div class="fixed bottom-8 right-8 z-[300] bg-black text-white px-8 py-4 translate-y-20 transition-transform duration-500 uppercase tracking-[0.2em] font-bold text-[10px] items-center gap-4 flex text-center" id="form-success">
+<span class="material-symbols-outlined text-green-400">check_circle</span>
+<span class="lang-es">Mensaje Enviado al Espacio Latente</span>
+<span class="lang-en hidden">Message Sent to the Latent Space</span>
+</div>
+<script>
+        // Scroll Pulse for Neural Line
+        const pulse = document.getElementById('neural-pulse');
+        window.addEventListener('scroll', () => {
+            const h = document.documentElement,
+                b = document.body,
+                st = 'scrollTop',
+                sh = 'scrollHeight';
+            const percent = (h[st] || b[st]) / ((h[sh] || b[sh]) - h.clientHeight) * 100;
+            pulse.style.height = percent + '%';
+        });
+
+        // Modal Logic
+        const modal = document.getElementById('project-modal');
+        const modalContent = document.getElementById('modal-content');
+        let currentModalData = null;
+        let currentImageIndex = 0;
+
+        function openModal(titleEs, titleEn, descEs, descEn, imgSrc) {
+            let images = [];
+            if (Array.isArray(imgSrc)) {
+                images = imgSrc;
+            } else if (typeof imgSrc === 'string') {
+                images = [imgSrc];
+            }
+            currentModalData = { titleEs, titleEn, descEs, descEn, images };
+            currentImageIndex = 0;
+            updateModalContent();
+
+            modal.classList.remove('hidden');
+            setTimeout(() => {
+                modalContent.classList.remove('translate-x-full');
+            }, 10);
+            document.body.style.overflow = 'hidden';
+        }
+
+        function updateModalContent() {
+            if (!currentModalData) return;
+            const { titleEs, titleEn, descEs, descEn, images } = currentModalData;
+            document.getElementById('modal-title').textContent = currentLang === 'es' ? titleEs : titleEn;
+            document.getElementById('modal-description').textContent = currentLang === 'es' ? descEs : descEn;
+            
+            const imgEl = document.getElementById('modal-img');
+            const prevBtn = document.getElementById('modal-prev-btn');
+            const nextBtn = document.getElementById('modal-next-btn');
+            const counterEl = document.getElementById('modal-img-counter');
+            
+            if (images && images.length > 0) {
+                imgEl.src = images[currentImageIndex];
+                if (images.length > 1) {
+                    if (prevBtn) prevBtn.classList.remove('hidden');
+                    if (nextBtn) nextBtn.classList.remove('hidden');
+                    if (counterEl) {
+                        counterEl.classList.remove('hidden');
+                        counterEl.textContent = `${currentImageIndex + 1} / ${images.length}`;
+                    }
+                } else {
+                    if (prevBtn) prevBtn.classList.add('hidden');
+                    if (nextBtn) nextBtn.classList.add('hidden');
+                    if (counterEl) counterEl.classList.add('hidden');
+                }
+            } else {
+                imgEl.src = '';
+                if (prevBtn) prevBtn.classList.add('hidden');
+                if (nextBtn) nextBtn.classList.add('hidden');
+                if (counterEl) counterEl.classList.add('hidden');
+            }
+        }
+
+        function prevModalImage(event) {
+            if (event) event.stopPropagation();
+            if (!currentModalData || !currentModalData.images || currentModalData.images.length <= 1) return;
+            currentImageIndex = (currentImageIndex - 1 + currentModalData.images.length) % currentModalData.images.length;
+            updateModalContent();
+        }
+
+        function nextModalImage(event) {
+            if (event) event.stopPropagation();
+            if (!currentModalData || !currentModalData.images || currentModalData.images.length <= 1) return;
+            currentImageIndex = (currentImageIndex + 1) % currentModalData.images.length;
+            updateModalContent();
+        }
+
+        function closeModal() {
+            modalContent.classList.add('translate-x-full');
+            setTimeout(() => {
+                modal.classList.add('hidden');
+            }, 500);
+            document.body.style.overflow = 'auto';
+        }
+
+        const EXPERIENCIAS_DATA = [
+            {
+                titleEs: "Inauguración YPF Full Black (Nordelta)",
+                titleEn: "YPF Full Black Opening (Nordelta)",
+                descEs: "Desarrollo: Avatar interactivo con la base de conocimientos global de YPF y lip-sync en tiempo real.\n\nHito: Validado y testeado en vivo por el CEO de YPF y la mesa directiva durante la apertura oficial.",
+                descEn: "Development: Interactive avatar with YPF's global knowledge base and real-time lip-sync.\n\nMilestone: Validated and live-tested by the YPF CEO and board of directors during the official opening.",
+                images: [
+                    "materialporfolio/YPFfullblack/IMG_20260508_164512.jpg",
+                    "materialporfolio/YPFfullblack/IMG_20260508_145201.jpg",
+                    "materialporfolio/YPFfullblack/IMG_20260508_164521.jpg",
+                    "materialporfolio/YPFfullblack/IMG_20260508_165052.jpg",
+                    "materialporfolio/YPFfullblack/IMG_20260508_165458.jpg",
+                    "materialporfolio/YPFfullblack/IMG_20260508_192351.jpg",
+                    "materialporfolio/YPFfullblack/IMG_20260508_192659.jpg"
+                ]
+            },
+            {
+                titleEs: "Inauguración Oficinas Bacar (Córdoba)",
+                titleEn: "Inauguration of Bacar Offices (Córdoba)",
+                descEs: "Desarrollo: Avatar anfitrión con enfoque en seguridad y monitoreo inteligente para la recepción de accesos.\n\nHito: Desplegado en la entrada principal de la nueva sede corporativa para la gestión de invitados en tiempo real.",
+                descEn: "Development: Host avatar with a focus on security and intelligent monitoring for access reception.\n\nMilestone: Deployed at the main entrance of the new corporate headquarters for real-time guest management.",
+                images: [
+                    "materialporfolio/Bacar/BACAR-13.jpeg",
+                    "materialporfolio/Bacar/bacarfondoavatar6.png",
+                    "materialporfolio/Bacar/AEROPUERTO-03.jpeg",
+                    "materialporfolio/Bacar/AVATAR.jpg",
+                    "materialporfolio/Bacar/BACAR-05.jpeg",
+                    "materialporfolio/Bacar/BACAR-08.jpeg",
+                    "materialporfolio/Bacar/BACAR-17.jpeg",
+                    "materialporfolio/Bacar/BACAR-18.jpeg"
+                ]
+            },
+            {
+                titleEs: "ExpoRed YPF (Stand Permaquim)",
+                titleEn: "ExpoRed YPF (Permaquim Stand)",
+                descEs: "Desarrollo: Avatar corporativo con lip-sync ultra-bajo delay y procesamiento de lenguaje natural (NLP).\n\nHito: Atracción principal del stand de Permaquim para la difusión de su catálogo de soluciones tecnológicas.",
+                descEn: "Development: Corporate avatar with ultra-low delay lip-sync and natural language processing (NLP).\n\nMilestone: Main attraction at the Permaquim stand for the dissemination of its technology solutions catalog.",
+                images: [
+                    "materialporfolio/ExpoYpf/IMG_20250731_112327.jpg",
+                    "materialporfolio/ExpoYpf/PERMA-MONTAJE.jpg",
+                    "materialporfolio/ExpoYpf/DSC_1348.JPG",
+                    "materialporfolio/ExpoYpf/DSC_1356.JPG",
+                    "materialporfolio/ExpoYpf/DSC_1377.JPG",
+                    "materialporfolio/ExpoYpf/DSC_1378.JPG",
+                    "materialporfolio/ExpoYpf/DSC_1401.JPG",
+                    "materialporfolio/ExpoYpf/DSC_1426.JPG"
+                ]
+            },
+            {
+                titleEs: "Evento Corporativo Green Armor (Costanera)",
+                titleEn: "Green Armor Corporate Event (Costanera)",
+                descEs: "Desarrollo: Sistema dual de recepcionistas virtuales con IA, integradas a lectores de códigos QR para acreditación automatizada.\n\nHito: Bienvenida personalizada por voz identificando a cada asistente en tiempo real al ingresar al predio.",
+                descEn: "Development: Dual AI virtual receptionist system integrated with QR code readers for automated credential validation.\n\nMilestone: Personalized voice welcome identifying each attendee in real-time upon entering the venue.",
+                images: [
+                    "materialporfolio/green armor/CARRUSEL GREEN ARMOR.png",
+                    "materialporfolio/green armor/CARRUSEL GREEN ARMOR (1).png",
+                    "materialporfolio/green armor/CARRUSEL GREEN ARMOR (2).png",
+                    "materialporfolio/green armor/CARRUSEL GREEN ARMOR (3).png",
+                    "materialporfolio/green armor/CARRUSEL GREEN ARMOR (4).png"
+                ]
+            },
+            {
+                titleEs: "Evento Social Janos Darwin",
+                titleEn: "Janos Darwin Social Event",
+                descEs: "Desarrollo: Avatar interactivo y asistente inteligente adaptado para la recepción y dinamización de eventos sociales de gran escala en salones Janos.\n\nHito: Recepción inmersiva interactuando con los invitados en tiempo real.",
+                descEn: "Development: Interactive avatar and intelligent assistant adapted for welcoming and boosting large-scale social events at Janos salons.\n\nMilestone: Immersive reception interacting with guests in real-time.",
+                images: [
+                    "materialporfolio/Janos darwin/IMG_20260114_184348.jpg",
+                    "materialporfolio/Janos darwin/IMG-20260114-WA0084.jpeg",
+                    "materialporfolio/Janos darwin/IMG_20260114_200426.jpg"
+                ]
+            },
+            {
+                titleEs: "Fiesta de Fin de Año Medtronic (Regional)",
+                titleEn: "Medtronic Year-End Party (Regional)",
+                descEs: "Desarrollo: Sistema de IA generativa para la creación automatizada de avatares personalizados a partir de fotografías de los asistentes.\n\nHito: Implementación y despliegue simultáneo en tres nodos regionales: Argentina, Chile y Perú.",
+                descEn: "Development: Generative AI system for the automated creation of personalized avatars from photos of the attendees.\n\nMilestone: Simultaneous implementation and deployment across three regional nodes: Argentina, Chile, and Peru.",
+                images: [
+                    "materialporfolio/Medtronic/videoframe_1180.png",
+                    "materialporfolio/Medtronic/20251217_144502251_iOS.jpg",
+                    "materialporfolio/Medtronic/20251217_145215086_iOS.jpg",
+                    "materialporfolio/Medtronic/20251217_145342774_iOS.jpg",
+                    "materialporfolio/Medtronic/videoframe_13203.png",
+                    "materialporfolio/Medtronic/videoframe_7000.png"
+                ]
+            },
+            {
+                titleEs: "Feria Internacional IASP (Parque de la Innovación)",
+                titleEn: "IASP International Fair (Innovation Park)",
+                descEs: "Desarrollo: Avatar inteligente \"PIA\" con soporte multi-idioma, gestión de agenda y datos del evento.\n\nHito: Presentado en tótem interactivo ante el Jefe de Gobierno de la Ciudad de Buenos Aires y el Ministro de Desarrollo Económico.",
+                descEn: "Development: Intelligent avatar \"PIA\" with multi-language support, schedule management, and event data access.\n\nMilestone: Presented on an interactive totem to the Mayor of Buenos Aires and the Minister of Economic Development.",
+                images: [
+                    "materialporfolio/PI/IMG_6863.jpeg",
+                    "materialporfolio/PI/pia.webp",
+                    "materialporfolio/PI/DSC_9589.JPG",
+                    "materialporfolio/PI/DSC_9591.JPG",
+                    "materialporfolio/PI/DSC_9592.JPG",
+                    "materialporfolio/PI/DSC_9595.JPG",
+                    "materialporfolio/PI/IMG_6706.JPG"
+                ]
+            },
+            {
+                titleEs: "Experiencia Inmersiva Fundación Real Madrid",
+                titleEn: "Real Madrid Foundation Immersive Experience",
+                descEs: "Desarrollo: Avatar interactivo de bienvenida y soporte para eventos corporativos e institucionales de la Fundación Real Madrid.\n\nHito: Sistema interactivo con base de conocimientos histórica y logística deportiva en tiempo real.",
+                descEn: "Development: Interactive welcoming and support avatar for corporate and institutional events of the Real Madrid Foundation.\n\nMilestone: Interactive system with historical knowledge base and sports logistics in real time.",
+                images: [
+                    "materialporfolio/Real Madrid/01_frame.jpg",
+                    "materialporfolio/Real Madrid/03_frame.jpg",
+                    "materialporfolio/Real Madrid/IMG_1248_frame.jpg"
+                ]
+            },
+            {
+                titleEs: "Cumbre de Ciberseguridad BA (Hotel Sheraton)",
+                titleEn: "BA Cybersecurity Summit (Sheraton Hotel)",
+                descEs: "Desarrollo: Avatar experto integrado con la base de conocimientos de buenas prácticas del equipo de ciberseguridad corporativa.\n\nHito: Desarrollado específicamente para el área de ciberseguridad del Gobierno de la Ciudad de Buenos Aires.",
+                descEn: "Development: Expert avatar integrated with the best practices knowledge base of the corporate cybersecurity team.\n\nMilestone: Developed specifically for the cybersecurity department of the Buenos Aires City Government.",
+                images: [
+                    "materialporfolio/sheraton/edit01.jpg",
+                    "materialporfolio/sheraton/DSC_9614.JPG",
+                    "materialporfolio/sheraton/IMG_6757.jpeg",
+                    "materialporfolio/sheraton/IMG_6761.jpeg"
+                ]
+            }
+        ];
+
+        function openExperienceModal(index) {
+            const data = EXPERIENCIAS_DATA[index];
+            if (!data) return;
+            openModal(data.titleEs, data.titleEn, data.descEs, data.descEn, data.images);
+        }
+
+        // Contact Form Handling
+        const form = document.querySelector('form');
+        const successMsg = document.getElementById('form-success');
+
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const btn = form.querySelector('button');
+            const originalText = btn.innerHTML;
+
+            btn.innerHTML = '<span class="material-symbols-outlined animate-spin">refresh</span>';
+            btn.disabled = true;
+
+            setTimeout(() => {
+                successMsg.classList.remove('translate-y-20');
+                btn.innerHTML = originalText;
+                btn.disabled = false;
+                form.reset();
+
+                setTimeout(() => {
+                    successMsg.classList.add('translate-y-20');
+                }, 4000);
+            }, 1500);
+        });
+
+        // Reveal Animations with Intersection Observer
+        const revealCallback = (entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                    observer.unobserve(entry.target);
+                }
+            });
+        };
+
+        const observer = new IntersectionObserver(revealCallback, {
+            threshold: 0.1
+        });
+
+        document.querySelectorAll('section > div').forEach(el => {
+            el.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10');
+            observer.observe(el);
+        });
+
+        // Simple play on hover logic for Motion Gallery
+        document.querySelectorAll('#videos video').forEach(video => {
+            video.parentElement.addEventListener('mouseenter', () => {
+                video.play();
+            });
+            video.parentElement.addEventListener('mouseleave', () => {
+                video.pause();
+                video.currentTime = 0;
+            });
+        });
+
+        // Simple Language Toggle Simulation
+        const langBtns = document.querySelectorAll('button.font-headline');
+        let currentLang = 'es';
+
+        langBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                currentLang = currentLang === 'es' ? 'en' : 'es';
+                document.querySelectorAll('.lang-es').forEach(el => {
+                    el.classList.toggle('hidden', currentLang !== 'es');
+                });
+                document.querySelectorAll('.lang-en').forEach(el => {
+                    el.classList.toggle('hidden', currentLang !== 'en');
+                });
+                btn.textContent = currentLang === 'es' ? 'EN/ES' : 'ES/EN';
+
+                // Update Modal Content if open
+                updateModalContent();
+            });
+        });
+
+        // n8n Slider and Tabs Controller
+        window.switchN8nTab = function(button, className) {
+            const slide = button.closest('.slider-slide');
+            if (!slide) return;
+            
+            // Hide all flows in this slide
+            slide.querySelectorAll('.n8n-flow-container').forEach(el => {
+                el.classList.add('hidden');
+            });
+            
+            // Show the selected flow
+            const targetFlow = slide.querySelector('.' + className);
+            if (targetFlow) targetFlow.classList.remove('hidden');
+            
+            // Reset all tab buttons in this slide
+            slide.querySelectorAll('.n8n-tab-btn').forEach(btn => {
+                btn.className = "n8n-tab-btn px-5 py-2 text-[10px] font-bold uppercase tracking-widest bg-white text-black/50 border border-black/10 hover:text-black hover:border-black transition-all";
+            });
+            
+            // Mark clicked button as active
+            button.className = "n8n-tab-btn px-5 py-2 text-[10px] font-bold uppercase tracking-widest bg-black text-white transition-all border border-black";
+        };
+
+        (function() {
+            let currentSlide = 0;
+            const slidesCount = 4;
+            const track = document.getElementById('n8n-slider-track');
+            const prevBtn = document.getElementById('n8n-prev');
+            const nextBtn = document.getElementById('n8n-next');
+            const dots = document.querySelectorAll('.n8n-dot');
+
+            function updateSlider() {
+                if (!track) return;
+                track.style.transform = `translateX(-${currentSlide * 25}%)`;
+                dots.forEach((dot, index) => {
+                    if (index === currentSlide) {
+                        dot.classList.add('bg-black', 'scale-125');
+                        dot.classList.remove('bg-black/20');
+                    } else {
+                        dot.classList.remove('bg-black', 'scale-125');
+                        dot.classList.add('bg-black/20');
+                    }
+                });
+            }
+
+            if (prevBtn) {
+                prevBtn.addEventListener('click', () => {
+                    currentSlide = (currentSlide - 1 + slidesCount) % slidesCount;
+                    updateSlider();
+                });
+            }
+
+            if (nextBtn) {
+                nextBtn.addEventListener('click', () => {
+                    currentSlide = (currentSlide + 1) % slidesCount;
+                    updateSlider();
+                });
+            }
+
+            dots.forEach((dot, index) => {
+                dot.addEventListener('click', () => {
+                    currentSlide = index;
+                    updateSlider();
+                });
+            });
+
+            // Tooltip implementation
+            const n8nTooltip = document.createElement('div');
+            n8nTooltip.id = 'n8n-tooltip';
+            document.body.appendChild(n8nTooltip);
+
+            document.querySelectorAll('.nodo-n8n, .nodo-n8n-overlay').forEach(node => {
+                node.addEventListener('mouseenter', (e) => {
+                    const title = node.getAttribute('data-node-title') || 'Nodo';
+                    const descEs = node.getAttribute('data-node-desc-es') || '';
+                    const descEn = node.getAttribute('data-node-desc-en') || '';
+                    const desc = (typeof currentLang !== 'undefined' && currentLang === 'en') ? descEn : descEs;
+                    n8nTooltip.innerHTML = `<strong>${title}</strong>${desc}`;
+                    n8nTooltip.style.opacity = '1';
+                });
+                node.addEventListener('mousemove', (e) => {
+                    n8nTooltip.style.left = (e.clientX + 15) + 'px';
+                    n8nTooltip.style.top = (e.clientY + 15) + 'px';
+                });
+                node.addEventListener('mouseleave', () => {
+                    n8nTooltip.style.opacity = '0';
+                });
+            });
+        })();
+
+        // --- ART GALLERY CINEMATIC PROJECTS CODE ---
+        (function() {
+            // Fallback Data in case Fetch fails (CORS / Local file scheme)
+            const FALLBACK_DATA = {
+                "VideoProyecto/proyecto_1_avatar": {
+                    titleEs: "Avatar Interactivo con IA en Tiempo Real",
+                    titleEn: "Real-Time Interactive AI Avatar",
+                    clientEs: "YPF (Evento de Apertura 'Full Black' en Nordelta)",
+                    clientEn: "YPF (Nordelta 'Full Black' Opening Event)",
+                    descriptionEs: "Desarrollo de un avatar digital interactivo que procesa y responde en tiempo real, combinando inteligencia artificial conversacional con síntesis de video hiperrealista. El proyecto tuvo su despliegue principal como una de las atracciones tecnológicas centrales en el evento de lanzamiento del concepto 'Full Black' de YPF en la estación insignia de Nordelta.",
+                    descriptionEn: "Development of an interactive digital avatar that processes and responds in real time, combining conversational AI with hyper-realistic video synthesis. Main deployment as a central tech attraction at YPF's 'Full Black' concept launch in Nordelta.",
+                    keyCapabilitiesEs: [
+                        "• Interacción de Alto Impacto: Sometido a pruebas de estrés y uso directo por parte de la comitiva directiva de YPF, demostrando una latencia mínima.",
+                        "• Experiencia de Usuario Inmersiva: Conversaciones naturales y dinámicas con los asistentes, potenciando la innovación de marca."
+                    ],
+                    keyCapabilitiesEn: [
+                        "• High-Impact Interaction: Stress-tested and used directly by YPF's executive board, demonstrating minimal latency.",
+                        "• Immersive User Experience: Natural and dynamic conversations with attendees, enhancing brand innovation."
+                    ],
+                    adaptabilityTitleEs: "ADAPTABILIDAD MULTI-SECTORIAL",
+                    adaptabilityTitleEn: "MULTI-SECTOR ADAPTABILITY",
+                    adaptabilityTextEs: "Experiencia consolidada en la creación y configuración de avatares interactivos para corporaciones, entidades globales y espacios públicos de vanguardia:<br>• Medtronic: Formación médica y asistencia técnica interactiva.<br>• Fundación Real Madrid: Experiencias gamificadas y atención institucional.<br>• Parque de Innovación de Buenos Aires: Guía tecnológico y dinamización.",
+                    adaptabilityTextEn: "Consolidated experience in creating and configuring interactive avatars for corporations and global entities:<br>• Medtronic: Medical training and interactive technical support.<br>• Real Madrid Foundation: Gamified experiences and institutional support.<br>• Buenos Aires Innovation Park: Technological guide and urban space management."
+                },
+                "VideoProyecto/proyecto_2_mail": {
+                    titleEs: "Sistema Automatizado de Gestión de Email con IA",
+                    titleEn: "Automated Email Management System with AI",
+                    clientEs: "Estancia Mayor (Mercado de carne referente en Buenos Aires)",
+                    clientEn: "Estancia Mayor (Reference Meat Market in Buenos Aires)",
+                    descriptionEs: "Diseño y despliegue de un agente inteligente de correo electrónico que opera en tiempo real, orientado a estructurar, clasificar y responder de manera autónoma los flujos de comunicación entrante y saliente de la organización.",
+                    descriptionEn: "Design and deployment of an intelligent real-time email agent, oriented to structure, classify, and autonomously respond to the incoming and outgoing communication flows of the organization.",
+                    keyCapabilitiesEs: [
+                        "• Atención Externa al Cliente: Clasificación inteligente de dudas, procesamiento de solicitudes y respuestas con tono institucional.",
+                        "• Eficiencia Operativa Interna: Herramienta de soporte para uso del equipo interno, facilitando la búsqueda de información.",
+                        "• Procesamiento del Lenguaje Natural (NLP): Capacidad para entender la intención del usuario y redactar correos profesionales de forma inmediata."
+                    ],
+                    keyCapabilitiesEn: [
+                        "• External Customer Support: Intelligent classification of inquiries, processing commercial requests, and drafting precise institutional replies.",
+                        "• Internal Operational Efficiency: Support tool for the internal team, facilitating quick information retrieval.",
+                        "• Natural Language Processing (NLP): Ability to understand user intent and draft professional and contextualized emails immediately."
+                    ],
+                    adaptabilityTitleEs: "ADAPTABILIDAD MULTI-SECTORIAL",
+                    adaptabilityTitleEn: "MULTI-SECTOR ADAPTABILITY",
+                    adaptabilityTextEs: "Este ecosistema de automatización de Email de nivel empresarial ha sido implementado y personalizado para otros rubros estratégicos como:<br>• Seguridad: Gestión de reportes, alertas y asignación automática de incidencias.<br>• Publicidad y Marketing: Filtrado de leads, respuestas a propuestas y briefings.",
+                    adaptabilityTextEn: "This enterprise email automation ecosystem has been implemented and customized for other strategic sectors:<br>• Security: Incident management, alerts, and automatic assignment.<br>• Advertising & Marketing: Lead filtering, proposal responses, and briefings."
+                },
+                "VideoProyecto/proyecto_3_ecommerce": {
+                    titleEs: "Flujo Automatizado de Generación Audiovisual para E-commerce",
+                    titleEn: "Automated Audiovisual Generation Pipeline for E-commerce",
+                    clientEs: "Permaquim (Líder en sistemas de gestión de efectivo y retail)",
+                    clientEn: "Permaquim (Leader in Cash Management and Retail Systems)",
+                    descriptionEs: "Desarrollo e integración de un pipeline basado en Inteligencia Artificial Generativa enfocado en la creación automatizada de activos digitales (imágenes de producto y videos promocionales) para plataformas de comercio electrónico y catálogos digitales.",
+                    descriptionEn: "Development and integration of a generative AI pipeline focused on the automated creation of digital assets (product images and promo videos) for e-commerce platforms and digital catalogs.",
+                    keyCapabilitiesEs: [
+                        "• Generación por Lotes: Optimización drástica de tiempos de producción, permitiendo escalar la creación de contenido para cientos de productos.",
+                        "• Consistencia Visual: Creación de fondos cinematográficos e iluminación realista manteniendo la precisión del producto real.",
+                        "• Eficiencia en Costos: Reducción de la dependencia de sesiones de fotos de estudio tradicionales y extensas jornadas de edición."
+                    ],
+                    keyCapabilitiesEn: [
+                        "• Batch Processing: Drastic optimization of production times, allowing the simultaneous scale of content creation for hundreds of items.",
+                        "• Visual Consistency: Cinematic backgrounds and realistic lighting while maintaining precise technical details of the actual product.",
+                        "• Cost Efficiency: Reducing reliance on traditional studio photoshoots and extensive video editing hours."
+                    ],
+                    adaptabilityTitleEs: "APLICACIÓN COMERCIAL",
+                    adaptabilityTitleEn: "COMMERCIAL APPLICATION",
+                    adaptabilityTextEs: "Un sistema ideal para empresas con amplios inventarios de B2B o Retail que requieran actualizar sus plataformas, marketplaces y redes sociales con contenido visual de alta conversión y nivel premium.",
+                    adaptabilityTextEn: "An ideal system for companies with large B2B or Retail inventories that need to update their platforms and marketplaces with high-converting, premium visual content."
+                },
+                "VideoProyecto/proyecto_4_wpp": {
+                    titleEs: "Agente de Inteligencia Artificial para WhatsApp",
+                    titleEn: "Artificial Intelligence Agent for WhatsApp",
+                    clientEs: "El Ombú (Constructora líder en Zona Oeste, Buenos Aires)",
+                    clientEn: "El Ombú (Leading Construction Company in West Zone, Buenos Aires)",
+                    descriptionEs: "Desarrollo e implementación de un agente conversacional automatizado en tiempo real a través del canal WhatsApp, diseñado para optimizar la atención al cliente y agilizar los procesos de consulta de una de las constructoras con mayor volumen de operación en la región.",
+                    descriptionEn: "Development and implementation of an automated, real-time WhatsApp agent, designed to optimize customer support and streamline query processes for a high-volume construction company.",
+                    keyCapabilitiesEs: [
+                        "• Respuesta Inmediata y Multi-tópico: Resolución en tiempo real de consultas complejas sobre catálogo, stock, precios y pedidos.",
+                        "• Disponibilidad 24/7: Canal automatizado que reduce drásticamente el tiempo de espera y absorbe la demanda de consultas repetitivas."
+                    ],
+                    keyCapabilitiesEn: [
+                        "• Immediate and Multi-Topic Response: Real-time resolution of complex inquiries about catalogs, stock, quotes, and order status.",
+                        "• 24/7 Availability: Automated communication channel that reduces wait times and absorbs repetitive support demands."
+                    ],
+                    adaptabilityTitleEs: "ADAPTABILIDAD MULTI-SECTORIAL",
+                    adaptabilityTitleEn: "MULTI-SECTOR ADAPTABILITY",
+                    adaptabilityTextEs: "La arquitectura y lógica de este agente han sido replicadas y adaptadas con éxito para empresas de diversos ecosistemas comerciales, incluyendo:<br>• Turismo: Automatización de reservas.<br>• Real Estate: Gestión de reclamos y expensas.<br>• Gastronomía: Pedidos y reservas de mesas.",
+                    adaptabilityTextEn: "The agent architecture and logic have been successfully replicated and adapted for various commercial ecosystems:<br>• Tourism: Booking automation.<br>• Real Estate: Incident management and expenses.<br>• Gastronomy: Order processing and table reservations."
+                }
+            };
+
+            // Parse raw text of descripcion.txt
+            function parseDescriptionText(text) {
+                const lines = text.split('\n');
+                let title = '';
+                let client = '';
+                let description = '';
+                let keyCapabilities = [];
+                let adaptabilityTitle = '';
+                let adaptabilityText = '';
+
+                for (let i = 0; i < lines.length; i++) {
+                    const line = lines[i].trim();
+                    if (line.startsWith('PROYECTO:')) {
+                        title = line.replace('PROYECTO:', '').trim();
+                    } else if (line.startsWith('CLIENTE DESTACADO:')) {
+                        client = line.replace('CLIENTE DESTACADO:', '').trim();
+                    }
+                }
+
+                const descIndex = lines.findIndex(l => l.includes('DESCRIPCIÓN DEL PROYECTO:'));
+                if (descIndex !== -1) {
+                    for (let i = descIndex + 1; i < lines.length; i++) {
+                        const line = lines[i].trim();
+                        if (line === '') continue;
+                        if (line.includes(':')) break;
+                        description += (description ? ' ' : '') + line;
+                    }
+                }
+
+                const capIndex = lines.findIndex(l => l.includes('CAPACIDADES CLAVE:'));
+                if (capIndex !== -1) {
+                    for (let i = capIndex + 1; i < lines.length; i++) {
+                        const line = lines[i].trim();
+                        if (line === '') continue;
+                        if (line.includes('ADAPTABILIDAD') || line.includes('APLICACIÓN') || (line.includes(':') && !line.startsWith('•'))) break;
+                        if (line.startsWith('•')) {
+                            keyCapabilities.push(line);
+                        } else if (keyCapabilities.length > 0) {
+                            keyCapabilities[keyCapabilities.length - 1] += ' ' + line;
+                        }
+                    }
+                }
+
+                const adaptIndex = lines.findIndex(l => l.includes('ADAPTABILIDAD MULTI-SECTORIAL:') || l.includes('APLICACIÓN COMERCIAL:'));
+                if (adaptIndex !== -1) {
+                    const lineHeader = lines[adaptIndex].trim();
+                    adaptabilityTitle = lineHeader.replace(':', '');
+                    for (let i = adaptIndex + 1; i < lines.length; i++) {
+                        const line = lines[i].trim();
+                        if (line === '') continue;
+                        if (line.includes('================')) break;
+                        if (line.startsWith('•')) {
+                            adaptabilityText += (adaptabilityText ? '<br>' : '') + line;
+                        } else {
+                            adaptabilityText += (adaptabilityText ? ' ' : '') + line;
+                        }
+                    }
+                }
+
+                return { title, client, description, keyCapabilities, adaptabilityTitle, adaptabilityText };
+            }
+
+            // Load all projects
+            async function loadProjects() {
+                const cards = document.querySelectorAll('.art-gallery-card');
+                
+                for (const card of cards) {
+                    const path = card.getAttribute('data-project-path');
+                    const fallback = FALLBACK_DATA[path];
+                    if (!fallback) continue;
+                    
+                    let data = null;
+                    try {
+                        // Attempt to fetch dynamically from local filesystem
+                        const response = await fetch(path + '/descripcion.txt');
+                        if (!response.ok) throw new Error('Failed to fetch description file');
+                        const text = await response.text();
+                        const parsed = parseDescriptionText(text);
+                        
+                        // If parsing succeeded and found core fields, merge with fallback
+                        if (parsed.title && parsed.description) {
+                            data = {
+                                titleEs: parsed.title,
+                                titleEn: fallback.titleEn, // keep English fallback since text file is Spanish
+                                clientEs: parsed.client,
+                                clientEn: fallback.clientEn,
+                                descriptionEs: parsed.description,
+                                descriptionEn: fallback.descriptionEn,
+                                keyCapabilitiesEs: parsed.keyCapabilities.length > 0 ? parsed.keyCapabilities : fallback.keyCapabilitiesEs,
+                                keyCapabilitiesEn: fallback.keyCapabilitiesEn,
+                                adaptabilityTitleEs: parsed.adaptabilityTitle || fallback.adaptabilityTitleEs,
+                                adaptabilityTitleEn: fallback.adaptabilityTitleEn,
+                                adaptabilityTextEs: parsed.adaptabilityText || fallback.adaptabilityTextEs,
+                                adaptabilityTextEn: fallback.adaptabilityTextEn
+                            };
+                        }
+                    } catch (e) {
+                        // Failed to fetch (CORS/offline), will fall back
+                    }
+                    
+                    // Fallback to static translated data if fetch fails or parsed data is invalid
+                    if (!data) {
+                        data = fallback;
+                    }
+
+                    // Populate Card Elements
+                    const clientSpanEs = card.querySelector('.project-client .lang-es');
+                    const clientSpanEn = card.querySelector('.project-client .lang-en');
+                    const titleSpanEs = card.querySelector('.project-title .lang-es');
+                    const titleSpanEn = card.querySelector('.project-title .lang-en');
+                    const descSpanEs = card.querySelector('.project-desc .lang-es');
+                    const descSpanEn = card.querySelector('.project-desc .lang-en');
+
+                    if (clientSpanEs) clientSpanEs.textContent = data.clientEs;
+                    if (clientSpanEn) clientSpanEn.textContent = data.clientEn;
+                    if (titleSpanEs) titleSpanEs.textContent = data.titleEs;
+                    if (titleSpanEn) titleSpanEn.textContent = data.titleEn;
+                    if (descSpanEs) descSpanEs.textContent = data.descriptionEs;
+                    if (descSpanEn) descSpanEn.textContent = data.descriptionEn;
+
+                    // Populate Capabilities
+                    const capabilitiesUl = card.querySelector('.project-capabilities');
+                    if (capabilitiesUl) {
+                        capabilitiesUl.innerHTML = '';
+                        
+                        // Spanish items
+                        data.keyCapabilitiesEs.forEach((item, idx) => {
+                            const li = document.createElement('li');
+                            li.className = 'lang-es';
+                            li.innerHTML = item;
+                            capabilitiesUl.appendChild(li);
+                        });
+
+                        // English items
+                        data.keyCapabilitiesEn.forEach((item, idx) => {
+                            const li = document.createElement('li');
+                            li.className = 'lang-en hidden';
+                            li.innerHTML = item;
+                            capabilitiesUl.appendChild(li);
+                        });
+                    }
+
+                    // Populate Adaptability
+                    const adaptTitle = card.querySelector('.project-adaptability-title');
+                    const adaptText = card.querySelector('.project-adaptability');
+                    
+                    if (adaptTitle) {
+                        adaptTitle.innerHTML = `
+                            <span class="lang-es">${data.adaptabilityTitleEs}</span>
+                            <span class="lang-en hidden">${data.adaptabilityTitleEn}</span>
+                        `;
+                    }
+                    if (adaptText) {
+                        adaptText.innerHTML = `
+                            <span class="lang-es">${data.adaptabilityTextEs}</span>
+                            <span class="lang-en hidden">${data.adaptabilityTextEn}</span>
+                        `;
+                    }
+                }
+                
+                // Update translations display according to current language
+                const currentL = (typeof currentLang !== 'undefined') ? currentLang : 'es';
+                document.querySelectorAll('#proyectos-destacados .lang-es').forEach(el => {
+                    el.classList.toggle('hidden', currentL !== 'es');
+                });
+                document.querySelectorAll('#proyectos-destacados .lang-en').forEach(el => {
+                    el.classList.toggle('hidden', currentL !== 'en');
+                });
+            }
+
+            // Initialize gallery behaviors
+            function initGallery() {
+                loadProjects();
+
+                // 1. Efficient Hover Interaction (play/pause video to save CPU/GPU)
+                const cards = document.querySelectorAll('.art-gallery-card');
+                cards.forEach(card => {
+                    const video = card.querySelector('video');
+                    
+                    card.addEventListener('mouseenter', () => {
+                        if (video) {
+                            video.play().catch(err => {
+                                // Ignore play interruptions
+                            });
+                        }
+                    });
+                    
+                    card.addEventListener('mouseleave', () => {
+                        if (video) {
+                            video.pause();
+                        }
+                    });
+                });
+
+                // 2. Collapsible Details Toggle
+                const expandBtns = document.querySelectorAll('.project-expand-btn');
+                expandBtns.forEach(btn => {
+                    btn.addEventListener('click', () => {
+                        const card = btn.closest('.art-gallery-card');
+                        const panel = card.querySelector('.project-details-panel');
+                        const isExpanded = panel.classList.toggle('is-expanded');
+                        
+                        btn.classList.toggle('is-active', isExpanded);
+                        
+                        // Update button text
+                        const btnTextEs = btn.querySelector('.btn-text.lang-es');
+                        const btnTextEn = btn.querySelector('.btn-text.lang-en');
+                        const icon = btn.querySelector('.material-symbols-outlined');
+                        
+                        if (isExpanded) {
+                            if (btnTextEs) btnTextEs.textContent = 'Ocultar detalles';
+                            if (btnTextEn) btnTextEn.textContent = 'Hide details';
+                        } else {
+                            if (btnTextEs) btnTextEs.textContent = 'Ver detalles';
+                            if (btnTextEn) btnTextEn.textContent = 'View details';
+                        }
+                    });
+                });
+
+                // 3. Carousel Scrolling and Drag-to-Scroll Setup
+                function initDragToScroll(containerId) {
+                    const carousel = document.getElementById(containerId);
+                    if (!carousel) return;
+                    let isDown = false;
+                    let startX;
+                    let scrollLeft;
+
+                    carousel.addEventListener('mousedown', (e) => {
+                        isDown = true;
+                        carousel.classList.add('active');
+                        startX = e.pageX - carousel.offsetLeft;
+                        scrollLeft = carousel.scrollLeft;
+                        carousel.style.scrollBehavior = 'auto';
+                        carousel.style.scrollSnapType = 'none';
+                    });
+
+                    carousel.addEventListener('mouseleave', () => {
+                        isDown = false;
+                        carousel.classList.remove('active');
+                        carousel.style.scrollBehavior = '';
+                        carousel.style.scrollSnapType = '';
+                    });
+
+                    carousel.addEventListener('mouseup', () => {
+                        isDown = false;
+                        carousel.classList.remove('active');
+                        carousel.style.scrollBehavior = '';
+                        carousel.style.scrollSnapType = '';
+                    });
+
+                    carousel.addEventListener('mousemove', (e) => {
+                        if (!isDown) return;
+                        e.preventDefault();
+                        const x = e.pageX - carousel.offsetLeft;
+                        const walk = (x - startX) * 1.5; // multiplier
+                        carousel.scrollLeft = scrollLeft - walk;
+                    });
+                }
+
+                function initCarouselArrows(containerId, prevBtnId, nextBtnId) {
+                    const container = document.getElementById(containerId);
+                    const prevBtn = document.getElementById(prevBtnId);
+                    const nextBtn = document.getElementById(nextBtnId);
+                    if (!container || !prevBtn || !nextBtn) return;
+
+                    const getScrollAmount = () => {
+                        const firstCard = container.firstElementChild;
+                        if (firstCard) {
+                            return firstCard.offsetWidth + 32; // Card width + gap
+                        }
+                        return 300;
+                    };
+
+                    prevBtn.addEventListener('click', () => {
+                        container.style.scrollBehavior = 'smooth';
+                        container.scrollLeft -= getScrollAmount();
+                    });
+
+                    nextBtn.addEventListener('click', () => {
+                        container.style.scrollBehavior = 'smooth';
+                        container.scrollLeft += getScrollAmount();
+                    });
+                }
+
+                // Initialize both drag-to-scroll and button scrolling
+                initDragToScroll('avatars-carousel-container');
+                initDragToScroll('experiences-carousel-container');
+                initCarouselArrows('avatars-carousel-container', 'avatars-prev', 'avatars-next');
+                initCarouselArrows('experiences-carousel-container', 'experiences-prev', 'experiences-next');
+            }
+
+            // Run when DOM is ready
+            if (document.readyState === 'loading') {
+                document.addEventListener('DOMContentLoaded', initGallery);
+            } else {
+                initGallery();
+            }
+        })();
+    </script>
+</body>
+</html>

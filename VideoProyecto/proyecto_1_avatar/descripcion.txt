@@ -1,0 +1,17 @@
+========================================================================
+PROYECTO: Avatar Interactivo con IA en Tiempo Real
+CLIENTE DESTACADO: YPF (Evento de Apertura 'Full Black' en Nordelta)
+========================================================================
+
+DESCRIPCIÓN DEL PROYECTO:
+Desarrollo de un avatar digital interactivo que procesa y responde en tiempo real, combinando inteligencia artificial conversacional con síntesis de video hiperrealista. El proyecto tuvo su despliegue principal como una de las atracciones tecnológicas centrales en el evento de lanzamiento del concepto 'Full Black' de YPF en la estación insignia de Nordelta.
+
+CAPACIDADES CLAVE:
+• Interacción de Alto Impacto: Sometido a pruebas de estrés y uso directo por parte de la comitiva   directiva de YPF, demostrando una latencia mínima y una alta fidelidad en las respuestas.
+• Experiencia de Usuario Inmersiva: Generación de conversaciones naturales y dinámicas con los   asistentes al evento, potenciando el branding y la innovación percibida de la marca.
+
+ADAPTABILIDAD MULTI-SECTORIAL:
+Experiencia consolidada en la creación y configuración de avatares interactivos para corporaciones, entidades globales y espacios públicos de vanguardia:
+• Medtronic (Líder en tecnología médica): Formación médica y asistencia técnica interactiva.
+• Fundación Real Madrid: Experiencias gamificadas y atención institucional.
+• Parque de Innovación de Buenos Aires: Guía tecnológico y dinamización del espacio urbano-digital.

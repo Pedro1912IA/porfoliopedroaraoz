@@ -1,0 +1,4 @@
+Evento Corporativo Green Armor (Costanera)
+Desarrollo: Sistema dual de recepcionistas virtuales con IA, integradas a lectores de códigos QR para acreditación automatizada.
+
+Hito: Bienvenida personalizada por voz identificando a cada asistente en tiempo real al ingresar al predio.

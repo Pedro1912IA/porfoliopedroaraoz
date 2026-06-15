@@ -1,0 +1,15 @@
+========================================================================
+PROYECTO: Flujo Automatizado de Generación Audiovisual para E-commerce
+CLIENTE DESTACADO: Permaquim (Líder en sistemas de gestión de efectivo y retail)
+========================================================================
+
+DESCRIPCIÓN DEL PROYECTO:
+Desarrollo e integración de un pipeline basado en Inteligencia Artificial Generativa enfocado en la creación automatizada de activos digitales (imágenes de producto y videos promocionales) para plataformas de comercio electrónico y catálogos digitales.
+
+CAPACIDADES CLAVE:
+• Generación por Lotes (Batch Processing): Optimización drástica de tiempos de producción   audiovisual, permitiendo escalar la creación de contenido para cientos de productos de hardware   complejo de forma simultánea.
+• Consistencia Visual y Estética: Creación de fondos cinematográficos, iluminación realista   y encuadres dinámicos manteniendo la precisión técnica del producto real.
+• Eficiencia en Costos: Reducción de la dependencia de sesiones de fotos de estudio tradicionales   y extensas jornadas de edición de video.
+
+APLICACIÓN COMERCIAL:
+Un sistema ideal para empresas con amplios inventarios de B2B o Retail que requieran actualizar sus plataformas, marketplaces y redes sociales con contenido visual de alta conversión y nivel premium.

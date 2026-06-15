@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+check_tags.py
+clean_original_experiences.py
+count_experiences.py
+inspect_transcript.py
+list_experiences_html.py
+read_logs.py
+code_action_*.txt
+original_experiences_view.txt
+screen.png

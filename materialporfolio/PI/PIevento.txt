@@ -1,0 +1,4 @@
+Feria Internacional IASP (Parque de la Innovación)
+Desarrollo: Avatar inteligente "PIA" con soporte multi-idioma, gestión de agenda y datos del evento.
+
+Hito: Presentado en tótem interactivo ante el Jefe de Gobierno de la Ciudad de Buenos Aires y el Ministro de Desarrollo Económico.

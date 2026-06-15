@@ -1,0 +1,4 @@
+Titulo:
+Sistema Automatizado de Content Marketing con IA
+Descripción:
+Solución de automatización avanzada en n8n e Inteligencia Artificial diseñada para escalar la producción creativa sin perder la identidad de marca. El sistema integra dos flujos clave: por un lado, automatiza el web scraping y mapeo web para consolidar las pautas de branding; por el otro, procesa esas pautas de forma inteligente para generar e iterar variaciones de anuncios visuales a gran escala. Una infraestructura ágil que reduce drásticamente los tiempos de diseño, optimiza los costos operativos y garantiza consistencia estética en cada campaña.

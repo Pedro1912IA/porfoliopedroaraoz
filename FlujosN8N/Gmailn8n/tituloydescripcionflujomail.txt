@@ -1,0 +1,4 @@
+Titulo:
+Sistema Avanzado de Gestión del Conocimiento y Agente de Atención por Email con IA
+Descripción:
+Ecosistema de automatización en n8n diseñado para centralizar la información institucional y automatizar la atención al cliente por correo electrónico mediante agentes inteligentes. El sistema consta de dos módulos integrados: el primero, realiza un scraping masivo y estructurado del sitio web de la empresa para que un LLM procese y convierta la información en una base de conocimientos dinámica almacenada. El segundo módulo,  actúa como un Agente de Mail autónomo que se activa ante correos entrantes, analiza el mensaje consultando la base de conocimientos previamente generada, redacta y envía respuestas personalizadas, y registra cada interacción en una hoja de calculo. Una solución integral para garantizar respuestas inmediatas, precisas y reducir drásticamente la carga operativa de soporte.

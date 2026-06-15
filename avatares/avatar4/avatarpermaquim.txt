@@ -1,0 +1,4 @@
+Avatar Permaquim
+Alcance: Solución corporativa orientada a la domótica y gestión operativa.
+
+Features: Capacidad de gestionar elementos del entorno, automatizar eventos y ejecutar acciones físicas como la apertura de accesos.

@@ -1,0 +1,4 @@
+Fiesta de Fin de Año Medtronic (Regional)
+Desarrollo: Sistema de IA generativa para la creación automatizada de avatares personalizados a partir de fotografías de los asistentes.
+
+Hito: Implementación y despliegue simultáneo en tres nodos regionales: Argentina, Chile y Perú.

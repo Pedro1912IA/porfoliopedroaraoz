@@ -1,0 +1,4 @@
+Avatar PI (Parque de la Innovación BA)
+Alcance: Asistente inteligente para el ecosistema tecnológico de Buenos Aires.
+
+Features: Soporte multi-idioma nativo y gestión autónoma de agenda integrada.

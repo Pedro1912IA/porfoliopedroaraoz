@@ -1,0 +1,18 @@
+========================================================================
+PROYECTO: Agente de Inteligencia Artificial para WhatsApp
+CLIENTE DESTACADO: El Ombú (Constructora líder en Zona Oeste, Buenos Aires)
+========================================================================
+
+DESCRIPCIÓN DEL PROYECTO:
+Desarrollo e implementación de un agente conversacional automatizado en tiempo real a través del canal WhatsApp, diseñado para optimizar la atención al cliente y agilizar los procesos de consulta de una de las constructoras con mayor volumen de operación en la región.
+
+CAPACIDADES CLAVE:
+• Respuesta Inmediata y Multi-tópico: Resolución en tiempo real de consultas complejas   sobre catálogo de materiales, disponibilidad de stock, localización y horarios de sucursales,   cotizaciones de precios y estado de pedidos.
+• Disponibilidad 24/7: Canal de comunicación automatizado que reduce drásticamente el tiempo   de espera de los clientes y absorbe la demanda de consultas repetitivas.
+
+ADAPTABILIDAD MULTI-SECTORIAL:
+La arquitectura y lógica de este agente han sido replicadas y adaptadas con éxito para empresas de diversos ecosistemas comerciales, incluyendo:
+• Turismo: Automatización de reservas, itinerarios y preguntas frecuentes.
+• Consorcios y Real Estate: Gestión de reclamos, expensas y comunicación comunitaria.
+• Gastronomía: Procesamiento de pedidos, reservas de mesas y presentación de menús dinámicos.
+• Otros sectores de servicios y retail de alta demanda.

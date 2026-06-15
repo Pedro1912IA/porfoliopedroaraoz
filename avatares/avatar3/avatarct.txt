@@ -1,0 +1,4 @@
+Avatar CT (Customer Touch)
+Alcance: Desarrollo internacional (Costa Rica) enfocado en conversión y engagement.
+
+Features: Captura de datos (data intake), despliegue de paneles dinámicos, trivias interactivas y triggers para videollamadas en directo.

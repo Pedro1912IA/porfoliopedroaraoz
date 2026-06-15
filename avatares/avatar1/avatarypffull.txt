@@ -1,0 +1,4 @@
+Avatar YPF Full (Evento)
+Alcance: Desarrollado para YPF Full con integración de base de conocimientos en tiempo real.
+
+Features: Lip-sync avanzado, carga dinámica de materiales y respuestas interactivas en vivo durante el evento.
