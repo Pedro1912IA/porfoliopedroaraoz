@@ -1570,7 +1570,8 @@
 </div>
 </div>
 <div class="md:col-span-8 md:pl-16">
-<form action="#" class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12" method="POST">
+<form action="https://api.web3forms.com/submit" class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12" method="POST">
+<input type="hidden" name="access_key" value="61e2e1cd-a6fb-4a02-86ed-7a6ad92c9066"/>
 <div class="form-group flex flex-col gap-2">
 <label class="form-label-minimal" for="name">
 <span class="lang-es">Nombre</span>
@@ -1904,16 +1905,38 @@
             btn.innerHTML = '<span class="material-symbols-outlined animate-spin">refresh</span>';
             btn.disabled = true;
 
-            setTimeout(() => {
-                successMsg.classList.remove('translate-y-20');
+            const formData = new FormData(form);
+            const dataObj = Object.fromEntries(formData);
+
+            fetch('https://api.web3forms.com/submit', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                    'Accept': 'application/json'
+                },
+                body: JSON.stringify(dataObj)
+            })
+            .then(async (response) => {
+                let json = await response.json();
+                if (response.status === 200 || json.success) {
+                    successMsg.classList.remove('translate-y-20');
+                    form.reset();
+                    setTimeout(() => {
+                        successMsg.classList.add('translate-y-20');
+                    }, 4000);
+                } else {
+                    console.error(json);
+                    alert(json.message || "Error al enviar el formulario.");
+                }
+            })
+            .catch(error => {
+                console.error(error);
+                alert("Hubo un error de conexión al enviar el mensaje.");
+            })
+            .finally(() => {
                 btn.innerHTML = originalText;
                 btn.disabled = false;
-                form.reset();
-
-                setTimeout(() => {
-                    successMsg.classList.add('translate-y-20');
-                }, 4000);
-            }, 1500);
+            });
         });
 
         // Reveal Animations with Intersection Observer
