@@ -430,12 +430,36 @@
 <button class="font-headline font-bold tracking-tighter uppercase text-black text-xs">
                     EN/ES
                 </button>
-<button class="lg:hidden text-primary">
+<button class="lg:hidden text-primary" onclick="toggleMobileMenu()">
 <span class="material-symbols-outlined text-3xl">menu</span>
 </button>
 </div>
 </div>
 </nav>
+
+<!-- Mobile Menu Overlay -->
+<div id="mobile-menu" class="fixed inset-0 z-[150] hidden transition-opacity duration-300 bg-white/95 backdrop-blur-lg">
+<div class="flex flex-col h-full justify-center items-center gap-8 text-center px-8">
+<button class="absolute top-6 right-8 text-black hover:rotate-90 transition-transform" onclick="toggleMobileMenu()">
+<span class="material-symbols-outlined text-3xl">close</span>
+</button>
+<a class="font-headline font-bold tracking-tighter uppercase text-black text-2xl hover:opacity-70 transition-opacity" href="#proyectos-destacados" onclick="toggleMobileMenu()">
+<span class="lang-es">Proyectos</span>
+<span class="lang-en hidden">Projects</span>
+</a>
+<a class="font-headline font-bold tracking-tighter uppercase text-black text-2xl hover:opacity-70 transition-opacity" href="#sobre-mi" onclick="toggleMobileMenu()">
+<span class="lang-es">Sobre mí</span>
+<span class="lang-en hidden">About Me</span>
+</a>
+<a class="font-headline font-bold tracking-tighter uppercase text-black text-2xl hover:opacity-70 transition-opacity" href="#contacto" onclick="toggleMobileMenu()">
+<span class="lang-es">Contacto</span>
+<span class="lang-en hidden">Contact</span>
+</a>
+<button class="font-headline font-bold tracking-tighter uppercase text-black text-xs border border-black/20 px-6 py-2.5 hover:bg-black hover:text-white transition-all mt-4">
+EN/ES
+</button>
+</div>
+</div>
 <!-- Hero Section (Inicio) -->
 <section class="relative h-screen w-full flex items-center justify-center bg-white overflow-hidden" id="inicio">
 <div class="absolute inset-0 bg-gradient-to-br from-white via-[#eaf6ff] to-white opacity-40 z-0"></div>
@@ -472,9 +496,9 @@
 <!-- Left and Right Gradient Overlays for Seamless Fade Edge Effect -->
 <div class="absolute left-0 top-0 bottom-0 w-16 md:w-32 bg-gradient-to-r from-white via-white/80 to-transparent z-10 pointer-events-none"></div>
 <div class="absolute right-0 top-0 bottom-0 w-16 md:w-32 bg-gradient-to-l from-white via-white/80 to-transparent z-10 pointer-events-none"></div>
-<div class="flex py-4 animate-marquee whitespace-nowrap min-w-full">
+<div class="flex py-4 animate-marquee whitespace-nowrap min-w-max">
 <!-- Logo Set 1 -->
-<div class="flex items-center justify-around gap-12 md:gap-24 px-12 min-w-full">
+<div class="flex items-center justify-around gap-12 md:gap-24 px-12 min-w-max shrink-0">
 <img loading="lazy" src="imagenesmarcas/ypflogo.png" alt="YPF" class="h-10 md:h-14 w-auto object-contain grayscale opacity-50 hover:opacity-100 hover:grayscale-0 transition-all duration-300 select-none"/>
 <img loading="lazy" src="imagenesmarcas/Grupo-Bacar-Horizontal-01.png" alt="Bacar" class="h-10 md:h-14 w-auto object-contain grayscale opacity-50 hover:opacity-100 hover:grayscale-0 transition-all duration-300 select-none"/>
 <img loading="lazy" src="imagenesmarcas/Medtronic-Logo.png" alt="Medtronic" class="h-10 md:h-14 w-auto object-contain grayscale opacity-50 hover:opacity-100 hover:grayscale-0 transition-all duration-300 select-none"/>
@@ -487,7 +511,7 @@
 <img loading="lazy" src="imagenesmarcas/images (1).jfif" alt="Brand Logo 2" class="h-10 md:h-14 w-auto object-contain grayscale opacity-50 hover:opacity-100 hover:grayscale-0 transition-all duration-300 select-none"/>
 </div>
 <!-- Duplicate Set for Seamless Loop -->
-<div class="flex items-center justify-around gap-12 md:gap-24 px-12 min-w-full">
+<div class="flex items-center justify-around gap-12 md:gap-24 px-12 min-w-max shrink-0">
 <img loading="lazy" src="imagenesmarcas/ypflogo.png" alt="YPF" class="h-10 md:h-14 w-auto object-contain grayscale opacity-50 hover:opacity-100 hover:grayscale-0 transition-all duration-300 select-none"/>
 <img loading="lazy" src="imagenesmarcas/Grupo-Bacar-Horizontal-01.png" alt="Bacar" class="h-10 md:h-14 w-auto object-contain grayscale opacity-50 hover:opacity-100 hover:grayscale-0 transition-all duration-300 select-none"/>
 <img loading="lazy" src="imagenesmarcas/Medtronic-Logo.png" alt="Medtronic" class="h-10 md:h-14 w-auto object-contain grayscale opacity-50 hover:opacity-100 hover:grayscale-0 transition-all duration-300 select-none"/>
@@ -508,7 +532,7 @@
     <div class="container mx-auto px-8 md:pl-24">
         <!-- Section Header -->
         <div class="mb-20">
-            <h2 class="font-headline text-5xl md:text-7xl font-black text-black tracking-tighter uppercase mb-2">
+            <h2 class="font-headline text-4xl md:text-7xl font-black text-black tracking-tighter uppercase mb-2">
                 <span class="lang-es">Casos de Estudio</span>
                 <span class="lang-en hidden">Case Studies</span>
             </h2>
@@ -751,7 +775,7 @@
 <!-- Automatizaciones Section -->
 <section class="py-32 bg-white border-t border-black/5" id="automatizaciones">
 <div class="container mx-auto px-8 mb-16 md:pl-24">
-<h2 class="font-headline text-5xl md:text-7xl font-black text-black tracking-tighter uppercase mb-2">
+<h2 class="font-headline text-4xl md:text-7xl font-black text-black tracking-tighter uppercase mb-2">
 <span class="lang-es">Automatizaciones</span>
 <span class="lang-en hidden">Automations</span>
 </h2>
@@ -789,7 +813,8 @@
 </div>
 <!-- Flujo 1: Mapeo y Enciclopedia (Canvas Blanco) -->
 <div class="wppn8n-flow-1 n8n-flow-container mb-8">
-<div class="relative w-full h-auto inline-block border border-black/5" style="background-color: #f7f7fa;">
+<div class="overflow-x-auto no-scrollbar w-full">
+<div class="relative min-w-[900px] lg:min-w-0 w-full h-auto inline-block border border-black/5" style="background-color: #f7f7fa;">
 <img loading="lazy" alt="n8n WhatsApp Encyclopedia Workflow" class="w-full h-auto block select-none" src="FlujosN8N/Wppn8n/FLUJOWPP1.PNG"/>
 <!-- Overlays Row 1 -->
 <div class="nodo-n8n-overlay" data-node-desc-en="Fires the company data extraction when the form is submitted." data-node-desc-es="Trigger de inicio al enviar el formulario con la URL de la marca." data-node-title="Disparador Formulario" style="left: 20.608%; top: 35.039%; width: 4.187%; height: 10.039%;"></div>
@@ -807,9 +832,11 @@
 <div class="nodo-n8n-overlay nodo-n8n-overlay-circle" data-node-desc-en="Language model used for data curation and ordering." data-node-desc-es="Modelo de lenguaje utilizado para la curaduría y ordenamiento." data-node-title="Gemini Pro" style="left: 60.8%; top: 78.0%; width: 3.3%; height: 8.0%;"></div>
 </div>
 </div>
+</div>
 <!-- Flujo 2: WhatsApp Chatbot Agente (Canvas Teal) -->
 <div class="wppn8n-flow-2 n8n-flow-container hidden mb-8">
-<div class="relative w-full h-auto inline-block border border-black/5" style="background-color: #f7f7fa;">
+<div class="overflow-x-auto no-scrollbar w-full">
+<div class="relative min-w-[900px] lg:min-w-0 w-full h-auto inline-block border border-black/5" style="background-color: #f7f7fa;">
 <img loading="lazy" alt="n8n WhatsApp Chatbot Workflow" class="w-full h-auto block select-none" src="FlujosN8N/Wppn8n/FLUJO2WPP.png"/>
 <!-- Overlays Row 1 -->
 <div class="nodo-n8n-overlay" data-node-desc-en="Fires upon receiving messages on official WhatsApp accounts." data-node-desc-es="Trigger de entrada de mensaje de WhatsApp." data-node-title="Disparador de Mensaje" style="left: 7.865%; top: 42.870%; width: 6.042%; height: 10.648%;"></div>
@@ -820,6 +847,7 @@
 <div class="nodo-n8n-overlay nodo-n8n-overlay-circle" data-node-desc-en="Language model used for conversational reasoning." data-node-desc-es="Modelo de lenguaje conversacional del agente." data-node-title="Gemini Pro" style="left: 34.3%; top: 67.0%; width: 4.2%; height: 7.5%;"></div>
 <div class="nodo-n8n-overlay nodo-n8n-overlay-circle" data-node-desc-en="Retains the contextual thread and previous messages of the chat session." data-node-desc-es="Mantiene el hilo contextual y los mensajes anteriores de la sesión de chat." data-node-title="Memoria" style="left: 41.8%; top: 67.0%; width: 4.2%; height: 7.5%;"></div>
 <div class="nodo-n8n-overlay nodo-n8n-overlay-circle" data-node-desc-en="Tool running logical reasoning of the chatbot." data-node-desc-es="Herramienta cognitiva de razonamiento lógico." data-node-title="Pensar" style="left: 49.3%; top: 67.0%; width: 4.2%; height: 7.5%;"></div>
+</div>
 </div>
 </div>
 <!-- Info Text Slide 1 -->
@@ -849,7 +877,8 @@
 </div>
 <!-- Flujo 1: Crear base de conocimientos (Canvas Verde) -->
 <div class="gmailn8n-flow-1 n8n-flow-container mb-8">
-<div class="relative w-full h-auto inline-block border border-black/5" style="background-color: #f7f7fa;">
+<div class="overflow-x-auto no-scrollbar w-full">
+<div class="relative min-w-[900px] lg:min-w-0 w-full h-auto inline-block border border-black/5" style="background-color: #f7f7fa;">
 <img loading="lazy" alt="n8n Knowledge Base Workflow" class="w-full h-auto block select-none" src="FlujosN8N/Gmailn8n/Gmailn8nflujo1.jpeg"/>
 <!-- Overlays Row 1 -->
 <div class="nodo-n8n-overlay" data-node-desc-en="Workflow trigger activated when the domain form is submitted." data-node-desc-es="Trigger de inicio del flujo al recibir el formulario con el dominio." data-node-title="Activador de Formulario" style="left: 13.125%; top: 28.667%; width: 4.500%; height: 8.111%;"></div>
@@ -870,9 +899,11 @@
 <div class="nodo-n8n-overlay nodo-n8n-overlay-circle" data-node-desc-en="Language model used by the agent to analyze and consolidate topics." data-node-desc-es="Modelo de lenguaje utilizado por el agente para analizar y consolidar los temas." data-node-title="Gemini Pro" style="left: 13.062%; top: 74.667%; width: 3.812%; height: 6.667%;"></div>
 </div>
 </div>
+</div>
 <!-- Flujo 2: Agente de Gmail (Canvas Amarillo) -->
 <div class="gmailn8n-flow-2 n8n-flow-container hidden mb-8">
-<div class="relative w-full h-auto inline-block border border-black/5" style="background-color: #f7f7fa;">
+<div class="overflow-x-auto no-scrollbar w-full">
+<div class="relative min-w-[900px] lg:min-w-0 w-full h-auto inline-block border border-black/5" style="background-color: #f7f7fa;">
 <img loading="lazy" alt="n8n Gmail Agent Workflow" class="w-full h-auto block select-none" src="FlujosN8N/Gmailn8n/Gmailn8nFlujo2.jpeg"/>
 <!-- Overlays Row 1 -->
 <div class="nodo-n8n-overlay" data-node-desc-en="Gmail trigger activated instantly upon receiving incoming emails." data-node-desc-es="Trigger de Gmail que se activa instantáneamente ante correos entrantes." data-node-title="Disparador Correo Recibido" style="left: 28.125%; top: 37.222%; width: 5.188%; height: 9.222%;"></div>
@@ -884,6 +915,7 @@
 <div class="nodo-n8n-overlay nodo-n8n-overlay-circle" data-node-desc-en="Tool allowing the agent to read the official consolidated documentation." data-node-desc-es="Herramienta que permite al agente leer la documentación oficial consolidada." data-node-title="Obtener Base de Conocimientos" style="left: 48.125%; top: 63.222%; width: 4.250%; height: 7.444%;"></div>
 <div class="nodo-n8n-overlay nodo-n8n-overlay-circle" data-node-desc-en="Tool to dispatch the drafted response email." data-node-desc-es="Herramienta para despachar el correo electrónico de respuesta redactado." data-node-title="Enviar Correo" style="left: 57.188%; top: 63.222%; width: 4.312%; height: 7.444%;"></div>
 <div class="nodo-n8n-overlay nodo-n8n-overlay-circle" data-node-desc-en="Tool to append audit details into the spreadsheet." data-node-desc-es="Herramienta para añadir los detalles de auditoría en la hoja de cálculo." data-node-title="Registrar Mensaje" style="left: 64.438%; top: 63.222%; width: 4.250%; height: 7.444%;"></div>
+</div>
 </div>
 </div>
 <!-- Info Text Slide 2 -->
@@ -909,7 +941,8 @@
 </div>
 <!-- Flujo 1: Generador de Activos de Productos (Canvas Verde) -->
 <div class="ecommercen8n-flow-1 n8n-flow-container mb-8">
-<div class="relative w-full h-auto inline-block border border-black/5" style="background-color: #f7f7fa;">
+<div class="overflow-x-auto no-scrollbar w-full">
+<div class="relative min-w-[900px] lg:min-w-0 w-full h-auto inline-block border border-black/5" style="background-color: #f7f7fa;">
 <img loading="lazy" alt="n8n eCommerce Workflow" class="w-full h-auto block select-none" src="FlujosN8N/Ecommercen8n/FlujoEcommerce1.jpeg"/>
 <!-- Overlays Row 1 -->
 <div class="nodo-n8n-overlay" data-node-desc-en="Fires upon receiving the form with details and URLs of the new product." data-node-desc-es="Se activa al recibir el formulario con los detalles y URLs del nuevo producto." data-node-title="Disparador Formulario" style="left: 2.125%; top: 24.444%; width: 3.875%; height: 6.889%;"></div>
@@ -940,6 +973,7 @@
 <div class="nodo-n8n-overlay" data-node-desc-en="Stores the final promotional video in Google Drive." data-node-desc-es="Almacena el video promocional final en la carpeta correspondiente de Google Drive." data-node-title="Subir Video de Salida" style="left: 88.250%; top: 66.444%; width: 3.812%; height: 6.778%;"></div>
 </div>
 </div>
+</div>
 <!-- Info Text Slide 3 -->
 <div class="md:pl-12">
 <h3 class="font-headline text-2xl md:text-3xl font-black text-black uppercase tracking-tight mb-4">
@@ -967,7 +1001,8 @@
 </div>
 <!-- Flujo 1: Build Brand Guidelines (Canvas Púrpura) -->
 <div class="briefn8n-flow-1 n8n-flow-container mb-8">
-<div class="relative w-full h-auto inline-block border border-black/5" style="background-color: #f7f7fa;">
+<div class="overflow-x-auto no-scrollbar w-full">
+<div class="relative min-w-[900px] lg:min-w-0 w-full h-auto inline-block border border-black/5" style="background-color: #f7f7fa;">
 <img loading="lazy" alt="n8n Brand Guidelines Workflow" class="w-full h-auto block select-none" src="FlujosN8N/Briefn8n/Briefflujon8n2.jpeg"/>
 <!-- Overlays Row 1 -->
 <div class="nodo-n8n-overlay" data-node-desc-en="Starts the workflow when a new product or brand URL is submitted via the form." data-node-desc-es="Inicia el flujo al ingresar un nuevo producto o URL de marca en el formulario." data-node-title="Disparador Formulario" style="left: 11.688%; top: 35.111%; width: 3.938%; height: 7.111%;"></div>
@@ -988,9 +1023,11 @@
 <div class="nodo-n8n-overlay nodo-n8n-overlay-circle" data-node-desc-en="Language model used by the agent to analyze and write the guidelines document." data-node-desc-es="Modelo de lenguaje utilizado por el agente para analizar y escribir el documento de pautas." data-node-title="Gemini Pro Model" style="left: 38.250%; top: 87.444%; width: 3.312%; height: 5.778%;"></div>
 </div>
 </div>
+</div>
 <!-- Flujo 2: Generación de videos Ads (Canvas Naranja) -->
 <div class="briefn8n-flow-2 n8n-flow-container hidden mb-8">
-<div class="relative w-full h-auto inline-block border border-black/5" style="background-color: #f7f7fa;">
+<div class="overflow-x-auto no-scrollbar w-full">
+<div class="relative min-w-[900px] lg:min-w-0 w-full h-auto inline-block border border-black/5" style="background-color: #f7f7fa;">
 <img loading="lazy" alt="n8n Ad Video Generation Workflow" class="w-full h-auto block select-none" src="FlujosN8N/Briefn8n/Briefflujon8n1.jpeg"/>
 <!-- Overlays Row 1 -->
 <div class="nodo-n8n-overlay" data-node-desc-en="Trigger activated once the guidelines are ready to initiate ad generation." data-node-desc-es="Trigger que se activa una vez creadas las pautas para iniciar los anuncios." data-node-title="Disparador Generar Anuncios" style="left: 11.500%; top: 43.667%; width: 4.000%; height: 7.111%;"></div>
@@ -1011,6 +1048,7 @@
 <div class="nodo-n8n-overlay" data-node-desc-en="Uploads the final high-quality ad image to Google Drive." data-node-desc-es="Sube el anuncio publicitario finalizado en alta calidad a Google Drive." data-node-title="Subir Anuncio Resultado" style="left: 86.000%; top: 71.333%; width: 4.062%; height: 7.111%;"></div>
 <!-- Resource Circle -->
 <div class="nodo-n8n-overlay nodo-n8n-overlay-circle" data-node-desc-en="Language model used for generating and refining image prompts." data-node-desc-es="Modelo de lenguaje utilizado para la generación y refinamiento de prompts de imagen." data-node-title="Gemini Pro Model" style="left: 44.875%; top: 7.111%; width: 3.312%; height: 5.889%;"></div>
+</div>
 </div>
 </div>
 <!-- Info Text Slide 4 -->
@@ -1456,7 +1494,7 @@
 <span class="lang-es">05 / Identidad</span>
 <span class="lang-en hidden">05 / Identity</span>
 </div>
-<h2 class="font-headline text-4xl md:text-6xl font-black text-black tracking-tighter uppercase mb-8 leading-tight">
+<h2 class="font-headline text-3xl md:text-6xl font-black text-black tracking-tighter uppercase mb-8 leading-tight">
 <span class="lang-es">Especialista en IA y<br/>Analista de Sistemas</span>
 <span class="lang-en hidden">AI Specialist &amp;<br/>Systems Analyst</span>
 </h2>
@@ -1485,7 +1523,7 @@
 <!-- Herramientas Section -->
 <section class="py-32 bg-white border-t border-black/5 overflow-hidden" id="herramientas">
 <div class="container mx-auto px-8 mb-16 md:pl-24">
-<h2 class="font-headline text-5xl md:text-7xl font-black text-black tracking-tighter uppercase mb-2">Stack
+<h2 class="font-headline text-4xl md:text-7xl font-black text-black tracking-tighter uppercase mb-2">Stack
             </h2>
 <div class="font-label text-xs tracking-[0.3em] text-black/40 uppercase font-bold">
 <span class="lang-es">06 / Arquitectura</span>
@@ -1549,7 +1587,7 @@
 <span class="lang-es">07 / Conexión</span>
 <span class="lang-en hidden">07 / Connection</span>
 </div>
-<h2 class="font-headline text-4xl md:text-6xl font-black text-black tracking-tighter uppercase mb-6 leading-tight">
+<h2 class="font-headline text-3xl md:text-6xl font-black text-black tracking-tighter uppercase mb-6 leading-tight">
 <span class="lang-es">Hablemos</span>
 <span class="lang-en hidden">Let's Talk</span>
 </h2>
@@ -1617,11 +1655,11 @@
 <!-- Project Modal -->
 <div class="fixed inset-0 z-[200] hidden" id="project-modal">
 <div class="absolute inset-0 bg-white/60 backdrop-blur-3xl" onclick="closeModal()"></div>
-<div class="absolute right-0 top-0 bottom-0 w-full md:w-[600px] bg-white shadow-2xl p-12 overflow-y-auto flex flex-col translate-x-full transition-transform duration-500 ease-out" id="modal-content">
-<button class="absolute top-8 right-8 text-black hover:rotate-90 transition-transform" onclick="closeModal()">
+<div class="absolute right-0 top-0 bottom-0 w-full md:w-[600px] bg-white shadow-2xl p-6 sm:p-12 overflow-y-auto flex flex-col translate-x-full transition-transform duration-500 ease-out" id="modal-content">
+<button class="absolute top-4 right-4 sm:top-8 sm:right-8 text-black hover:rotate-90 transition-transform" onclick="closeModal()">
 <span class="material-symbols-outlined text-3xl">close</span>
 </button>
-<div class="mt-20">
+<div class="mt-12 sm:mt-20">
 <div class="aspect-[16/9] bg-black mb-12 overflow-hidden relative group/modal-img" id="modal-img-container">
 <img loading="lazy" alt="" class="w-full h-full object-contain" id="modal-img" src=""/>
 <!-- Prev Button -->
@@ -1637,7 +1675,7 @@
 1 / 1
 </div>
 </div>
-<h3 class="font-headline text-6xl font-black text-black uppercase tracking-tighter mb-6" id="modal-title">Project Title
+<h3 class="font-headline text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black text-black uppercase tracking-tighter mb-6" id="modal-title">Project Title
                 </h3>
 <div class="neural-line w-full h-[1px] mb-8"></div>
 <p class="font-body text-black/60 text-lg leading-relaxed uppercase tracking-wider mb-12 whitespace-pre-line" id="modal-description">
@@ -1973,6 +2011,19 @@
             });
         });
 
+        // Mobile Menu Toggle
+        window.toggleMobileMenu = function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            if (!mobileMenu) return;
+            if (mobileMenu.classList.contains('hidden')) {
+                mobileMenu.classList.remove('hidden');
+                document.body.style.overflow = 'hidden';
+            } else {
+                mobileMenu.classList.add('hidden');
+                document.body.style.overflow = 'auto';
+            }
+        };
+
         // Simple Language Toggle Simulation
         const langBtns = document.querySelectorAll('button.font-headline');
         let currentLang = 'es';
@@ -1986,7 +2037,9 @@
                 document.querySelectorAll('.lang-en').forEach(el => {
                     el.classList.toggle('hidden', currentLang !== 'en');
                 });
-                btn.textContent = currentLang === 'es' ? 'EN/ES' : 'ES/EN';
+                langBtns.forEach(b => {
+                    b.textContent = currentLang === 'es' ? 'EN/ES' : 'ES/EN';
+                });
 
                 // Update Modal Content if open
                 updateModalContent();
@@ -2081,6 +2134,18 @@
                     n8nTooltip.style.opacity = '0';
                 });
             });
+
+            // Dismiss tooltip on touch/click outside nodes
+            document.addEventListener('click', (e) => {
+                if (!e.target.closest('.nodo-n8n') && !e.target.closest('.nodo-n8n-overlay')) {
+                    n8nTooltip.style.opacity = '0';
+                }
+            });
+            document.addEventListener('touchstart', (e) => {
+                if (!e.target.closest('.nodo-n8n') && !e.target.closest('.nodo-n8n-overlay')) {
+                    n8nTooltip.style.opacity = '0';
+                }
+            }, { passive: true });
         })();
 
         // --- ART GALLERY CINEMATIC PROJECTS CODE ---
